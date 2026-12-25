@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "@tsconfig/node24": "^24",
+    "@tsconfig/strictest": "~2.0.9"
+  },
+  "description": "Costume Core in SKOS",
+  "devDependencies": {},
+  "homepage": "https://github.com/kos-kit/costume-core",
+  "license": "Apache-2.0",
+  "name": "costume-core",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kos-kit/costume-core.git"
+  },
+  "scripts": {
+  },
+  "type": "module",
+  "version": "0.0.0"
+}
