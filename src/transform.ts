@@ -1,5 +1,6 @@
 import type { NamedNode } from "@rdfjs/types";
 import builderFactory, { type $Object } from "@rdfx/builder";
+import dataFactory from "@rdfx/data-factory";
 import { coco } from "./coco.js";
 import type { TermsCsvRow } from "./TermsCsvRow.js";
 import type { VariantTermsCsvRow } from "./VariantTermsCsvRow.js";
@@ -27,7 +28,7 @@ export function* transform({
         featureConceptSchemeIdentifiers.get(feature);
       if (!featureConceptSchemeIdentifier) {
         featureConceptSchemeIdentifier = coco(
-          `concept-scheme/${encodeURIComponent(feature)}`,
+          `feature/${encodeURIComponent(feature)}`,
         );
         yield skos.ConceptScheme(featureConceptSchemeIdentifier, {
           prefLabel: feature,
@@ -40,11 +41,11 @@ export function* transform({
       topConceptOf.push(featureConceptSchemeIdentifier);
     }
 
-    yield skos.Concept(coco("id"), {
+    yield skos.Concept(coco(termsCsvRow.id), {
       definitions: termsCsvRow.description_text_en
-        ? [termsCsvRow.description_text_en]
+        ? [dataFactory.literal(termsCsvRow.description_text_en, "en")]
         : [],
-      prefLabel: termsCsvRow.display_name_en!,
+      prefLabel: dataFactory.literal(termsCsvRow.display_name_en!, "en"),
       topConceptOf,
     });
   }
