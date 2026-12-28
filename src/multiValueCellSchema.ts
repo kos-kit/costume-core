@@ -1,7 +1,7 @@
 import { z } from "zod";
 
 export function multiValueCellSchema(delimiter: string) {
-  z.preprocess(
+  return z.preprocess(
     (val) =>
       typeof val === "string"
         ? val

@@ -1,11 +1,14 @@
 {
   "dependencies": {
+    "@rdfjs/types": "~2.0.1",
     "@rdfx/builder": "0.0.83",
     "@rdfx/collection": "0.0.83",
     "@rdfx/data-factory": "0.0.83",
+    "@rdfx/iri": "0.0.83",
     "@rdfx/serializer": "0.0.83",
     "@rdfx/logger": "0.0.83",
     "@rdfx/resource": "0.0.83",
+    "@tpluscode/rdf-ns-builders": "~7.0.0",
     "@types/node": "^24",
     "cmd-ts": "~0.15.0",
     "csv-parse": "~7.0.3",
@@ -33,6 +36,7 @@
     "check": "biome check .",
     "check:write": "biome check --write .",
     "check:write:unsafe": "biome check --write --unsafe .",
+    "etl": "src/cli.ts etl",
     "typecheck": "tsc --noEmit",
     "typecheck:watch": "tsc --noEmit -w"
   },
