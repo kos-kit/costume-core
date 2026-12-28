@@ -1,12 +1,20 @@
 {
   "dependencies": {
-    "@rdfx/builder": "0.0.82",
-    "@rdfx/logger": "0.0.82",
+    "@rdfx/builder": "0.0.83",
+    "@rdfx/collection": "0.0.83",
+    "@rdfx/data-factory": "0.0.83",
+    "@rdfx/serializer": "0.0.83",
+    "@rdfx/logger": "0.0.83",
+    "@rdfx/resource": "0.0.83",
     "@types/node": "^24",
     "cmd-ts": "~0.15.0",
+    "csv-parse": "~7.0.3",
+    "date-fns": "~4.4.0",
     "pino": "~10.4.0",
     "pino-pretty": "~13.2.0",
-    "tsx": "~4.23.16"
+    "tsx": "~4.23.16",
+    "typescript": "7.1.2",
+    "zod": "~4.6.7"
   },
   "description": "Costume Core in SKOS",
   "devDependencies": {
