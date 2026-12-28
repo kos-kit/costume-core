@@ -9,7 +9,7 @@ import { transform } from "./transform.js";
 run(
   subcommands({
     cmds: {
-      transform: command({
+      etl: command({
         name: "etl",
         args: {
           termsCsvFilePath: option({

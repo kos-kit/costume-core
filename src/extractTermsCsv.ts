@@ -22,7 +22,7 @@ export async function extractTermsCsv(
     if (!parseResult.success) {
       throw new Error(
         `terms CSV line ${info.lines}: ${parseResult.error.issues
-          .map((i) => `${i.path.join(".")}: ${i.message}`)
+          .map((i) => `${i.path.join(".")}: ${i.message} (input: ${i.input})`)
           .join("; ")}`,
       );
     }

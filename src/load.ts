@@ -15,16 +15,18 @@ export function load(models: Iterable<$Object>): void {
     toRdfResource(model, { resourceSet });
   }
 
-  serializeSync([...dataset], {
-    format: "text/turtle",
-    prefixes: new PrefixMap(
-      [
-        ["coco", coco("")],
-        ["skos", namespaces.skos[""]],
-      ],
-      {
-        factory: dataFactory,
-      },
-    ),
-  });
+  process.stdout.write(
+    serializeSync([...dataset], {
+      format: "text/turtle",
+      prefixes: new PrefixMap(
+        [
+          ["coco", coco("")],
+          ["skos", namespaces.skos[""]],
+        ],
+        {
+          factory: dataFactory,
+        },
+      ),
+    }).unsafeCoerce(),
+  );
 }

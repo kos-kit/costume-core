@@ -16,6 +16,10 @@ export function* transform({
   const featureConceptSchemeIdentifiers = new Map<string, NamedNode>();
 
   for (const termsCsvRow of termsCsvRows) {
+    if (!termsCsvRow.display_name_en) {
+      continue;
+    }
+
     const topConceptOf: NamedNode[] = [];
 
     for (const feature of termsCsvRow.features ?? []) {
@@ -37,8 +41,10 @@ export function* transform({
     }
 
     yield skos.Concept(coco("id"), {
-      definitions: termsCsvRow.description_text_en,
-      prefLabel: termsCsvRow.display_name_en,
+      definitions: termsCsvRow.description_text_en
+        ? [termsCsvRow.description_text_en]
+        : [],
+      prefLabel: termsCsvRow.display_name_en!,
       topConceptOf,
     });
   }
