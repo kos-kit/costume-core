@@ -1,4 +1,4 @@
-import type { NamedNode } from "@rdfjs/types";
+import type { Literal, NamedNode } from "@rdfjs/types";
 import builderFactory, { type $Object } from "@rdfx/builder";
 import dataFactory from "@rdfx/data-factory";
 import { coco } from "./coco.js";
@@ -41,12 +41,16 @@ export function* transform({
       topConceptOf.push(featureConceptSchemeIdentifier);
     }
 
-    const definitions: (string | ReturnType<typeof dcmitype.Text>)[] = [];
-
+    const definitions: (Literal | ReturnType<typeof dcmitype.Text>)[] = [];
     if (termsCsvRow.description_text_en) {
-      definitions.push(termsCsvRow.description_text_en);
+      const descriptionTextLiteral = dataFactory.literal(
+        termsCsvRow.description_text_en,
+        "en",
+      );
+      definitions.push(descriptionTextLiteral);
       definitions.push(
         dcmitype.Text(undefined, {
+          creator: termsCsvRow.description_rights_author,
           license: termsCsvRow.description_rights_license
             ? dcterms.LicenseDocument(
                 dataFactory.namedNode(termsCsvRow.description_rights_license),
@@ -54,7 +58,7 @@ export function* transform({
                   label: termsCsvRow.description_rights_license_label,
                 },
               )
-            : [],
+            : undefined,
           rights: termsCsvRow.description_rights_statement
             ? dcterms.RightsStatement(
                 dataFactory.namedNode(termsCsvRow.description_rights_statement),
@@ -62,18 +66,36 @@ export function* transform({
                   label: termsCsvRow.description_rights_statement_label,
                 },
               )
-            : [],
+            : undefined,
           source: termsCsvRow.description_rights_source_url
             ? dataFactory.namedNode(termsCsvRow.description_rights_source_url)
-            : [],
-          value: termsCsvRow.description_text_en,
+            : undefined,
+          value: descriptionTextLiteral,
         }),
+      );
+    }
+
+    const related: NamedNode[] = [];
+    if (termsCsvRow.AATID) {
+      related.push(
+        dataFactory.namedNode(
+          `http://vocab.getty.edu/aat/${termsCsvRow.AATID}`,
+        ),
+      );
+    }
+    if (termsCsvRow.WikidataID) {
+      related.push(
+        dataFactory.namedNode(`http://www.wikidata.org/entity/Q1335051`),
       );
     }
 
     yield skos.Concept(coco(termsCsvRow.id), {
       definitions,
-      prefLabel: dataFactory.literal(termsCsvRow.display_name_en!, "en"),
+      editorialNotes: termsCsvRow.notes,
+      prefLabel: termsCsvRow.display_name_en
+        ? dataFactory.literal(termsCsvRow.display_name_en, "en")
+        : undefined,
+      related,
       topConceptOf,
     });
   }
