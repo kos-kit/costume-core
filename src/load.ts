@@ -23,6 +23,7 @@ export function load(models: Iterable<$Object>): void {
           ["coco", coco("")],
           ["dcmitype", namespaces.dcmitype[""]],
           ["dcterms", namespaces.dcterms[""]],
+          ["foaf", namespaces.foaf[""]],
           ["rdf", namespaces.rdf[""]],
           ["rdfs", namespaces.rdfs[""]],
           ["skos", namespaces.skos[""]],

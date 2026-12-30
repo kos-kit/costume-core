@@ -50,7 +50,11 @@ export function* transform({
       definitions.push(descriptionTextLiteral);
       definitions.push(
         dcmitype.Text(undefined, {
-          creator: termsCsvRow.description_rights_author,
+          creator: termsCsvRow.description_rights_author
+            ? dcterms.Agent(undefined, {
+                name: termsCsvRow.description_rights_author,
+              })
+            : undefined,
           license: termsCsvRow.description_rights_license
             ? dcterms.LicenseDocument(
                 dataFactory.namedNode(termsCsvRow.description_rights_license),
@@ -92,6 +96,7 @@ export function* transform({
     yield skos.Concept(coco(termsCsvRow.id), {
       definitions,
       editorialNotes: termsCsvRow.notes,
+      modified: termsCsvRow.modified_date,
       prefLabel: termsCsvRow.display_name_en
         ? dataFactory.literal(termsCsvRow.display_name_en, "en")
         : undefined,
