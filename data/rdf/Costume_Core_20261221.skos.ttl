@@ -35,6 +35,31 @@
 
 coco:CC00001 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Schließe (Verschluss)"@de,
+    "Schließen (Verschlüsse)"@de,
+    "Schnalle (Verschluss)"@de,
+    "Schnallen (Verschlüsse)"@de,
+    "αγκράφα"@el,
+    "αγκράφες"@el,
+    "πόρπες"@el,
+    "πόρπη"@el,
+    "buckle (strap accessory)"@en,
+    "buckles (strap accessories)"@en,
+    "abrazadera"@es,
+    "argolla"@es,
+    "hebilla (accesorios para sujetar)"@es,
+    "hebillas (accesorios para sujetar)"@es,
+    "boucle"@fr,
+    "boucles"@fr,
+    "אבזם"@he,
+    "אבזמים"@he,
+    "fibbia"@it,
+    "fibbie"@it,
+    "gesp (bevestigingsmiddel)"@nl,
+    "gespen (bevestigingsmiddelen)"@nl,
+    "kopča"@sr,
+    "kopče"@sr;
   skos:definition
     "Devices used for fastening consisting of a usually open rectangular or rounded frame and a tongue or catch attached to one side or a vertical bar attached across the center. Sometimes used alone as an ornament."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -53,6 +78,25 @@ coco:CC00001 a skos:Concept;
 
 coco:CC00002 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Knopf (Befestigungselement)"@de,
+    "Knöpfe (Befestigungselemente)"@de,
+    "κουμπί"@el,
+    "κουμπιά"@el,
+    "button (fastener)"@en,
+    "buttons (fasteners)"@en,
+    "botón (sujetador)"@es,
+    "botones (sujetador)"@es,
+    "bouton"@fr,
+    "boutons"@fr,
+    "כפתור"@he,
+    "כפתורים"@he,
+    "bottone"@it,
+    "bottoni"@it,
+    "knoop (bevestigingsmiddel)"@nl,
+    "knopen (bevestigingsmiddelen)"@nl,
+    "dugmad"@sr,
+    "dugme"@sr;
   skos:definition
     "Disks, balls, or devices of other shape having holes or a shank by which they are sewn or secured to an article and that are used as fasteners by passing through a buttonhole or loop or a trimming."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -71,6 +115,27 @@ coco:CC00002 a skos:Concept;
 
 coco:CC00003 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Posamentenverschluss"@de,
+    "Posamentenverschlüsse"@de,
+    "Posamentverschluss"@de,
+    "Posamentverschlüsse"@de,
+    "frog (fastener)"@en,
+    "frogs (fasteners)"@en,
+    "horquilla (sujetador)"@es,
+    "horquillas (sujetador)"@es,
+    "brandebourg"@fr,
+    "brandebourgs"@fr,
+    "לולאה סינית"@he,
+    "לולאות סיניות"@he,
+    "alamari"@it,
+    "alamaro"@it,
+    "brandebourg (bevestigingsmiddel)"@nl,
+    "brandebourgs (bevestigingsmiddelen)"@nl,
+    "pervaz od gajtana ili širita"@sr,
+    "pervazi od gajtana ili širita"@sr,
+    "ukrasna kopča"@sr,
+    "ukrasne kopče"@sr;
   skos:definition
     "Two-part fasteners for a coat, jacket, or other garment usually made of a looped braid or cord in an ornamental design on one edge of the garment that attaches around a knot, toggle, or similar device on the other side. (AAT)"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -89,6 +154,18 @@ coco:CC00003 a skos:Concept;
 
 coco:CC00004 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Haftel"@de,
+    "Haken und Öse"@de,
+    "Haken und Ösen"@de,
+    "hook and eye"@en,
+    "hooks and eyes"@en,
+    "hooks-and-eyes"@en,
+    "gancho y ojo"@es,
+    "ganchos y ojos"@es,
+    "hembrilla-aldabilla"@es,
+    "haak en oog"@nl,
+    "haken en ogen"@nl;
   skos:definition
     "Two-part fastening devices, as on a garment or a door, consisting of a hook that catches over a bar or into a loop."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -141,6 +218,22 @@ coco:CC00006 a skos:Concept;
 
 coco:CC00007 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "φόρεμα κρουαζέ"@el,
+    "φορέματα κρουαζέ"@el,
+    "wrap dress"@en,
+    "wrap dresses"@en,
+    "wrap-dress"@en,
+    "robe portefeuille"@fr,
+    "robes portefeuilles"@fr,
+    "שמלות מעטפת"@he,
+    "שמלת מעטפת"@he,
+    "abiti a portafoglio"@it,
+    "abito a portafoglio"@it,
+    "wikkeljurk"@nl,
+    "wikkeljurken"@nl,
+    "haljina na preklop"@sr,
+    "haljine na preklop"@sr;
   skos:definition
     "Dresses constructed so that panels cross over each other and can be fastened. These are of varied design and may be in any length and have a variety of sleeve types and necklines."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -159,6 +252,18 @@ coco:CC00007 a skos:Concept;
 
 coco:CC00008 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Druckknopf"@de,
+    "Druckknöpfe"@de,
+    "snap"@en,
+    "snaps"@en,
+    "boterola"@es,
+    "buterola"@es,
+    "buterolas"@es,
+    "doile"@es,
+    "bouton-pression"@fr,
+    "drukknop"@nl,
+    "drukknopen"@nl;
   skos:definition
     "Fastening devices that close with a click when the two parts are fitted tightly into each other."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -214,6 +319,19 @@ coco:CC00010 a skos:Concept;
 
 coco:CC00011 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Knebel (Befestigungselement)"@de,
+    "Knebelknopf"@de,
+    "Knebelknöpfe"@de,
+    "closings, toggle"@en,
+    "toggle"@en,
+    "toggle closings"@en,
+    "toggles"@en,
+    "prendedor"@es,
+    "prendedores"@es,
+    "bouton en bâtonnet"@fr,
+    "knevel"@nl,
+    "knevels"@nl;
   skos:definition
     "Rodlike buttons of wood or other material, attached to cord, leather, or chain loops and designed to be passed through another loop as a fastener on a garment."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -300,6 +418,28 @@ coco:CC00015 a skos:Concept;
 
 coco:CC00016 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "halter (main garment)"@en,
+    "halter top"@en,
+    "halter tops"@en,
+    "halters (main garments)"@en,
+    "tops, halter"@en,
+    "camiseta sin espalda"@es,
+    "camisolín"@es,
+    "camisolínes"@es,
+    "corsage bain-de-soleil"@fr,
+    "halterlijfje"@nl,
+    "halterlijfjes"@nl,
+    "haltertop"@nl,
+    "haltertops"@nl,
+    "三角背心"@zh-hant,
+    "坦肩露背上裝"@zh-hant,
+    "肚兜"@zh-hant,
+    "軛圈領露背女裝"@zh-hant,
+    "露背背心"@zh-hant,
+    "è quān lǐng lòu bèi nǚ zhuāng"@zh-latn-pinyin-x-hanyu,
+    "e quan ling lou bei nü zhuang"@zh-latn-pinyin-x-notone,
+    "e ch'üan ling lou pei nü chuang"@zh-latn-wadegile;
   skos:definition
     "Garments having a strap encircling the neck and supporting the front of the bodice, leaving shoulders and most of the back bare."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -376,6 +516,19 @@ coco:CC00021 a skos:Concept;
 
 coco:CC00022 a skos:Concept;
   dcterms:modified "2026-11-08T19:16:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Robe ronde"@de,
+    "Robes rondes"@de,
+    "dresses, round"@en,
+    "gowns, round"@en,
+    "round dresses"@en,
+    "round gown"@en,
+    "round gowns"@en,
+    "capa redonda"@es,
+    "capas redondas"@es,
+    "robe élégante ronde"@fr,
+    "round gown"@nl,
+    "round gowns"@nl;
   skos:definition
     "Refers to 18th- and 19th-century full-length gowns cut without a center front opening in the skirt and usually without a train."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -462,6 +615,29 @@ coco:CC00027 a skos:Concept;
 
 coco:CC00028 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Ascotkrawatte"@de,
+    "Ascotkrawatten"@de,
+    "Plastron"@de,
+    "Plastrons"@de,
+    "ascot"@el-latn,
+    "ascot"@en,
+    "ascots"@en,
+    "ascot"@es,
+    "ascots"@es,
+    "ascot"@fr,
+    "lavallière"@fr,
+    "lavallières"@fr,
+    "אסקוט"@he,
+    "עניבות אסקוט"@he,
+    "cravatta alla lavallière"@it,
+    "cravatte alla lavallière"@it,
+    "ascot das"@nl,
+    "ascot dassen"@nl,
+    "herenhalsdoek"@nl,
+    "herenhalsdoeken"@nl,
+    "askot kravata"@sr,
+    "askot kravate"@sr;
   skos:definition
     "Neckcloths with broad ends usually looped and tied under the chin and sometimes secured by a stickpin."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -479,6 +655,31 @@ coco:CC00028 a skos:Concept;
 
 coco:CC00029 a skos:Concept;
   dcterms:modified "2026-11-08T19:18:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "όρθιοι γιακάδες"@el,
+    "όρθιος γιακάς"@el,
+    "band (collar)"@en,
+    "band-collar"@en,
+    "bands (collars)"@en,
+    "cinta (cuello)"@es,
+    "cintas (cuello)"@es,
+    "pied de col"@fr,
+    "pieds de col"@fr,
+    "צווארון עומד"@he,
+    "צווארונים עומדים"@he,
+    "colleti alla coreana"@it,
+    "colletto alla coreana"@it,
+    "boord (kledingonderdeel)"@nl,
+    "boorden (kledingonderdelen)"@nl,
+    "opstaande kraag"@nl,
+    "opstaande kragen"@nl,
+    "ruska kragna"@sr,
+    "ruske kragne"@sr,
+    "寬幅白領 (衣領)"@zh-hant,
+    "領圈"@zh-hant,
+    "kuān fú bái lǐng"@zh-latn-pinyin-x-hanyu,
+    "kuan fu bai ling"@zh-latn-pinyin-x-notone,
+    "k'uan fu pai ling"@zh-latn-wadegile;
   skos:definition
     "Flat, stand-up collars, starched, wired, or otherwise stiffened, especially those commonly worn by men and women in the 17th century."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -498,6 +699,21 @@ coco:CC00029 a skos:Concept;
 
 coco:CC00030 a skos:Concept;
   dcterms:modified "2026-11-08T19:17:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "bertha"@en,
+    "bertha collars"@en,
+    "berthas"@en,
+    "berta"@es,
+    "bertas"@es,
+    "berthe"@fr,
+    "berthe"@nl,
+    "berthes"@nl,
+    "圓寬花邊領"@zh-hant,
+    "花邊寬領"@zh-hant,
+    "蓓沙領"@zh-hant,
+    "bèi shā lǐng"@zh-latn-pinyin-x-hanyu,
+    "bei sha ling"@zh-latn-pinyin-x-notone,
+    "pei sha ling"@zh-latn-wadegile;
   skos:definition
     "Deep, capelike collars, often of lace or silk, worn about the shoulders by women."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -515,6 +731,13 @@ coco:CC00030 a skos:Concept;
 
 coco:CC00031 a skos:Concept;
   dcterms:modified "2026-11-08T19:18:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "bow (clothing accessory)"@en,
+    "bow-knot"@en,
+    "bowknot"@en,
+    "bows (costume accessories)"@en,
+    "strik (kledingaccessoire)"@nl,
+    "strikken (kledingaccessoires)"@nl;
   skos:definition
     "Applied clothing accessories that may be made of rope, ribbon or fabric. These consist of knots with two loops and two ends, fixed into decorative elements attached to clothing or other objects."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -594,6 +817,25 @@ coco:CC00035 a skos:Concept;
 
 coco:CC00036 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Jabot"@de,
+    "Jabots"@de,
+    "φιόγκοι λαιμού"@el,
+    "φιόγκος λαιμού"@el,
+    "jabot"@en,
+    "jabots"@en,
+    "jabot"@es,
+    "jabots"@es,
+    "jabot"@fr,
+    "jabots"@fr,
+    "צווארון מלמלה"@he,
+    "צווארוני מלמלה"@he,
+    "jabot"@it,
+    "jabot"@nl,
+    "jabots"@nl,
+    "jabotten"@nl,
+    "žabo"@sr,
+    "žaboi"@sr;
   skos:definition
     "Detachable, made-up cascades of soft fabric, often lace, worn at the center front of the neckline over other garments. (AAT)"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -674,6 +916,31 @@ coco:CC00040 a skos:Concept;
 
 coco:CC00041 a skos:Concept;
   dcterms:modified "2026-12-21T19:48:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Polohemd"@de,
+    "Polohemden"@de,
+    "Poloshirt"@de,
+    "Poloshirts"@de,
+    "μπλούζα πόλο"@el,
+    "μπλούζες πόλο"@el,
+    "polo shirt"@en,
+    "polo shirts"@en,
+    "polos (shirts)"@en,
+    "shirt, polo"@en,
+    "shirts, polo"@en,
+    "camisa de tenis"@es,
+    "polo"@es,
+    "polos"@es,
+    "polo"@fr,
+    "polos"@fr,
+    "חולצות פולו"@he,
+    "חולצת פולו"@he,
+    "maglietta da polo"@it,
+    "magliette da polo"@it,
+    "poloshirt"@nl,
+    "poloshirts"@nl,
+    "polo majica"@sr,
+    "polo majice"@sr;
   skos:prefLabel "polo shirt collar"@en;
   skos:related
     <http://vocab.getty.edu/aat/300209896>,
@@ -721,6 +988,26 @@ coco:CC00045 a skos:Concept;
 
 coco:CC00046 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Schultertuch"@de,
+    "Schultertücher"@de,
+    "σάλι"@el,
+    "shawl"@en,
+    "shawls"@en,
+    "chal"@es,
+    "echarpe"@es,
+    "châle"@fr,
+    "châles"@fr,
+    "צעיף"@he,
+    "צעיפים"@he,
+    "של"@he,
+    "שלים"@he,
+    "scialle"@it,
+    "scialli"@it,
+    "omslagdoek"@nl,
+    "omslagdoeken"@nl,
+    "šal"@sr,
+    "šalovi"@sr;
   skos:definition
     "Large pieces of square, oblong, or triangular cloth worn over main garments as a covering for the shoulders and arms."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -1746,6 +2033,39 @@ coco:CC00103 a skos:Concept;
 
 coco:CC00104 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Turnüre"@de,
+    "Turnüren"@de,
+    "bustle"@el-latn,
+    "τουρνούρι"@el,
+    "τουρνούρια"@el,
+    "bottoms, false"@en,
+    "bums (underwear)"@en,
+    "bums, false"@en,
+    "bustle"@en,
+    "bustles"@en,
+    "cork rumps"@en,
+    "culs postiches"@en,
+    "false bottoms"@en,
+    "false bums"@en,
+    "rolls, bum"@en,
+    "rumps"@en,
+    "rumps, cork"@en,
+    "polisón"@es,
+    "polisones"@es,
+    "tournure"@fr,
+    "tournures"@fr,
+    "רפידה"@he,
+    "רפידות"@he,
+    "cul-de-Paris"@nl,
+    "culs-de-Paris"@nl,
+    "queue"@nl,
+    "queue de paris"@nl,
+    "queues"@nl,
+    "tournure"@nl,
+    "tournures"@nl,
+    "turnir"@sr,
+    "turniri"@sr;
   skos:definition
     "Frames of varied construction worn at or below the waist in the back to distend the garment backward at the hips."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -1761,6 +2081,32 @@ coco:CC00104 a skos:Concept;
 
 coco:CC00105 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Unterhemd"@de,
+    "Unterhemden"@de,
+    "πουκάμισα μακριά"@el,
+    "πουκάμισο μακρύ"@el,
+    "chemise (underwear)"@en,
+    "chemises (underwear)"@en,
+    "shifts (chemises)"@en,
+    "smocks (chemises)"@en,
+    "camiseta (ropa interior)"@es,
+    "camisetas (ropa interior)"@es,
+    "chemise de femme"@fr,
+    "combinaison-culotte"@fr,
+    "combinaisons-culotte"@fr,
+    "תחתוניות"@he,
+    "תחתונית"@he,
+    "sottoveste"@it,
+    "sottovesti"@it,
+    "chemise"@nl,
+    "chemises"@nl,
+    "hemd"@nl,
+    "hemden"@nl,
+    "onderhemd"@nl,
+    "onderhemden"@nl,
+    "kratak kombinezon"@sr,
+    "kratki kombinezoni"@sr;
   skos:definition
     "Loose-fitting, straight-hanging shirtlike underwear with or without sleeves, usually extending to the hip or knee."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -1776,6 +2122,25 @@ coco:CC00105 a skos:Concept;
 
 coco:CC00106 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "παλτά"@el,
+    "παλτό"@el,
+    "coat (garment)"@en,
+    "coats (garments)"@en,
+    "americana"@es,
+    "cazadora"@es,
+    "chaqueta"@es,
+    "chaquetas"@es,
+    "manteau"@fr,
+    "manteaux"@fr,
+    "מעיל"@he,
+    "מעילים"@he,
+    "cappotti"@it,
+    "cappotto"@it,
+    "jas"@nl,
+    "jassen"@nl,
+    "kaput"@sr,
+    "kaputi"@sr;
   skos:definition
     "Main garments usually fitted to the upper body, extending below the hip line, open at the front or side and generally having sleeves. Also, similar outer garments worn for warmth or protection from the weather."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -1794,6 +2159,25 @@ coco:CC00106 a skos:Concept;
 
 coco:CC00107 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Krinoline"@de,
+    "Krinolinen"@de,
+    "κρινολίνα"@el,
+    "κρινολίνο"@el,
+    "crinoline"@en,
+    "crinolines"@en,
+    "crinolina"@es,
+    "enagua de percal"@es,
+    "crinoline"@fr,
+    "crinolines"@fr,
+    "תחתוניות חישוקים"@he,
+    "תחתונית חישוקים"@he,
+    "crinolina"@it,
+    "crinoline"@it,
+    "crinoline"@nl,
+    "crinolines"@nl,
+    "krinolina"@sr,
+    "krinoline"@sr;
   skos:definition
     "Petticoats originally made with a stiff, woven fabric of horsehair, linen, cotton, or wool. Later often used in conjunction with hoops of whalebone or steel."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -1862,6 +2246,35 @@ coco:CC00111 a skos:Concept;
 
 coco:CC00112 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Trägerkleid"@de,
+    "Trägerkleider"@de,
+    "πιναφόρ"@el,
+    "dresses, pinafore"@en-gb,
+    "pinafore dress"@en-gb,
+    "pinafore dresses"@en-gb,
+    "jumper (dress)"@en-us,
+    "jumpers (dresses)"@en-us,
+    "jumper (dress)"@en,
+    "jumper dress"@en,
+    "pinafore dress"@en,
+    "pinafore dresses"@en,
+    "jumper (vestido)"@es,
+    "jumpers (vestido)"@es,
+    "pichi"@es,
+    "chasuble (dress)"@fr,
+    "chasubles (dresses)"@fr,
+    "robe chasuble"@fr,
+    "robes chasubles"@fr,
+    "סרפן"@he,
+    "סרפנים"@he,
+    "scamiciati"@it,
+    "scamiciato"@it,
+    "overgooier"@nl,
+    "overgooiers"@nl,
+    "schortjurk"@nl,
+    "schortjurken"@nl,
+    "pinafor haljina"@sr;
   skos:definition
     "Sleeveless dresses or skirts with straps and a partial or full bodice, usually worn over a shirt or blouse by women and children."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -1878,6 +2291,27 @@ coco:CC00112 a skos:Concept;
 
 coco:CC00113 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Mantua"@de,
+    "Mantuas"@de,
+    "mantua"@el-latn,
+    "mantoas"@en,
+    "mantua"@en,
+    "mantuas"@en,
+    "mantue"@en,
+    "mantua"@es,
+    "mantuas"@es,
+    "mantoue"@fr,
+    "robe de cour"@fr,
+    "robes de cour"@fr,
+    "בגדי גוף"@he,
+    "שמלת מנטואה"@he,
+    "mantua"@it,
+    "mantua"@nl,
+    "mantua's"@nl,
+    "mantuas"@nl,
+    "mantua"@sr,
+    "mantue"@sr;
   skos:definition
     "Type of ladies' garment that first developed in the 1670s in Europe; they were relatively loose, gown- or coat-like garments worn belted at the waist with a long train draped at the hips to reveal the front of the matching petticoat below. This style replaced the earlier stiff, constricting boned bodice-and-skirt style previously worn by women. As the style evolved, the pleats at the front were reduced in number and the bodice was opened, with the torso now covered by a stiffened piece of fabric known as a stomacher. Originally an informal style, the mantua gradually developed as formal dress and the skirt grew to extraordinary proportions. The mantua was thought to display silk designs to their best advantage, as they were draped rather than cut; as such, it is believed the garment was named after Mantua, Italy, where expensive silks were produced. However, it has also been suggested that the name derives from manteau, the French term for a coat."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -1893,6 +2327,28 @@ coco:CC00113 a skos:Concept;
 
 coco:CC00114 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "πιναφόρ"@el,
+    "pinnies"@en-gb,
+    "pinny"@en-gb,
+    "pinafore"@en-us,
+    "pinafores"@en-us,
+    "pinafore"@en,
+    "pintora"@es,
+    "pintoras"@es,
+    "devanteau"@fr,
+    "robe tablier"@fr,
+    "robes tabliers"@fr,
+    "סרפן"@he,
+    "סרפנים"@he,
+    "kinderschort"@nl,
+    "kinderschorten"@nl,
+    "schort met borststuk"@nl,
+    "schorten met borststuk"@nl,
+    "schortjurk"@nl,
+    "schortjurken"@nl,
+    "kecelja"@sr,
+    "kecelje"@sr;
   skos:definition
     "Sleeveless apronlike garments which have a skirt and a bodice portion and which cover the front, sides, and a portion of the back. Worn over main garments for protection or ornamentation."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -1970,6 +2426,30 @@ coco:CC00120 a skos:Concept;
 
 coco:CC00121 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Etuikleid"@de,
+    "Etuikleider"@de,
+    "Futteralkleid"@de,
+    "Futteralkleider"@de,
+    "φόρεμα εφαρμοστό"@el,
+    "φορέματα εφαρμοστά"@el,
+    "dresses, sheath"@en,
+    "sheath dress"@en,
+    "sheath dresses"@en,
+    "sheaths (dresses)"@en,
+    "vestido recto"@es,
+    "vestido recto entallado"@es,
+    "vestidos rectos"@es,
+    "fourreau"@fr,
+    "fourreaux"@fr,
+    "robe fourreau"@fr,
+    "robes fourreaux"@fr,
+    "שמלה צמודה"@he,
+    "שמלות צמודות"@he,
+    "kokerjurk"@nl,
+    "kokerjurken"@nl,
+    "etui haljina"@sr,
+    "etui haljine"@sr;
   skos:definition
     "Close-fitting dresses with a tight, straight skirt."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2006,6 +2486,27 @@ coco:CC00122 a skos:Concept;
 
 coco:CC00123 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Unterrock"@de,
+    "Unterröcke"@de,
+    "κομπινεζόν"@el,
+    "slip (underwear)"@en,
+    "slips (underwear)"@en,
+    "viso (ropa interior)"@es,
+    "visos (ropa interior)"@es,
+    "combinaison"@fr,
+    "combinaison-jupon"@fr,
+    "combinaisons"@fr,
+    "תחתוניות"@he,
+    "תחתונית"@he,
+    "sottoveste"@it,
+    "sottovesti"@it,
+    "onderjurk (ondergoed)"@nl,
+    "onderjurken (ondergoed)"@nl,
+    "kombinezon"@sr,
+    "kombinezoni"@sr,
+    "podsuknja"@sr,
+    "podsuknje"@sr;
   skos:definition
     "Underwear usually made the length of the garment under which it is to be worn, thereby taking the place of a lining. Usually applied to full slips with a bodice and shoulder straps made in dress length. Prefer \"half slips\" for skirtlike underwear extending from the waist to near the hemline of the garment with which it is worn."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2029,6 +2530,18 @@ coco:CC00124 a skos:Concept;
 
 coco:CC00125 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Toga"@de,
+    "Togae"@de,
+    "Togen"@de,
+    "toga (mantle)"@en,
+    "togas (mantles)"@en,
+    "toga (manto)"@es,
+    "togas (mantos)"@es,
+    "toge"@fr,
+    "robes (mantels)"@nl,
+    "toga (Romeins)"@nl,
+    "toga's (Romeins)"@nl;
   skos:definition
     "Loose mantles of undyed woolen cloth worn by men and women of ancient Rome. Also, similar loose wraps made of various fabrics and worn in various historical periods."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2045,6 +2558,25 @@ coco:CC00125 a skos:Concept;
 
 coco:CC00126 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Tunika"@de,
+    "Tuniken"@de,
+    "τουνίκα"@el,
+    "τουνίκες"@el,
+    "tunic"@en,
+    "tunics"@en,
+    "túnica"@es,
+    "túnicas"@es,
+    "tunique"@fr,
+    "tuniques"@fr,
+    "טוניקה"@he,
+    "טוניקות"@he,
+    "tunica"@it,
+    "tuniche"@it,
+    "tuniek"@nl,
+    "tunieken"@nl,
+    "tunika"@sr,
+    "tunike"@sr;
   skos:definition
     "Simple slip-on garments made with or without sleeves and usually knee-length or longer and belted at the waist; especially those worn by men and women of ancient Greece and Rome. Also, garments extending from the neckline to the waist or longer, usually high-necked and worn over other garments."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2138,6 +2670,30 @@ coco:CC00132 a skos:Concept;
 
 coco:CC00133 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Kimono"@de,
+    "Kimonos"@de,
+    "κιμονό"@el,
+    "kimono"@en,
+    "kimonos"@en,
+    "kimono"@es,
+    "quimono"@es,
+    "quimonos"@es,
+    "kimono"@fr,
+    "kimonos"@fr,
+    "חלוק יפני"@he,
+    "קימונו"@he,
+    "קימונואים"@he,
+    "kimoni"@it,
+    "kimono"@it,
+    "kimono"@nl,
+    "kimono's"@nl,
+    "kimona"@sr,
+    "kimono"@sr,
+    "和服"@zh-hant,
+    "hé fú"@zh-latn-pinyin-x-hanyu,
+    "he fu"@zh-latn-pinyin-x-notone,
+    "ho fu"@zh-latn-wadegile;
   skos:definition
     "Loose, wide-sleeved garments fastened around the waist with an obi or broad sash, traditionally worn by Japanese men and women."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2278,6 +2834,15 @@ coco:CC00142 a skos:Concept;
 
 coco:CC00143 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "sleeveless pullover"@en,
+    "sleeveless pullovers"@en,
+    "tank top"@en,
+    "débardeur"@fr,
+    "debardeur"@nl,
+    "debardeurs"@nl,
+    "slipover"@nl,
+    "slipovers"@nl;
   skos:prefLabel "sleeveless pullovers"@en;
   skos:related <http://vocab.getty.edu/aat/300411733>.
 
@@ -2379,6 +2944,20 @@ coco:CC00149 a skos:Concept;
 
 coco:CC00150 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "hanging sleeve"@en,
+    "hanging sleeves"@en,
+    "sleeves, hanging"@en,
+    "hanging sleeve"@es,
+    "hanging sleeves"@es,
+    "hangmouw"@nl,
+    "hangmouwen"@nl,
+    "垂袖"@zh-hant,
+    "天使袖"@zh-hant,
+    "懸飾袖"@zh-hant,
+    "xuán shì xiù"@zh-latn-pinyin-x-hanyu,
+    "xuan shi xiu"@zh-latn-pinyin-x-notone,
+    "hsüan shih hsiu"@zh-latn-wadegile;
   skos:definition
     "Long loose sleeves with a slit through which the arm can emerge. Also, long false decorative sleeves attached to the back of the armhole. Worn by men, women, or children especially from the 15th through the 18th century."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2446,6 +3025,36 @@ coco:CC00154 a skos:Concept;
 
 coco:CC00155 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Bolero"@de,
+    "Boleros"@de,
+    "μπολερό"@el,
+    "bolero"@en,
+    "bolero jackets"@en,
+    "boleros"@en,
+    "jackets, bolero"@en,
+    "bolero"@es,
+    "boleros"@es,
+    "torera"@es,
+    "boléro"@fr,
+    "boléros"@fr,
+    "בולרו"@he,
+    "בולרואים"@he,
+    "boleri"@it,
+    "bolero"@it,
+    "bolero"@nl,
+    "bolero's"@nl,
+    "bolera"@sr,
+    "bolero"@sr,
+    "女用無釦短上衣"@zh-hant,
+    "女用短上衣"@zh-hant,
+    "女裝短上衣"@zh-hant,
+    "波麗洛式上衣"@zh-hant,
+    "波麗露"@zh-hant,
+    "西班牙男短上衣"@zh-hant,
+    "po li luo shi shang yi"@zh-latn-pinyin-x-hanyu,
+    "pō lì luò shì shàng yī"@zh-latn-pinyin-x-hanyu,
+    "p'o li lo shih shang i"@zh-latn-wadegile;
   skos:definition
     "Waist-length or shorter jackets, with or without sleeves, usually collarless, and worn open in the front; originally worn by men in Spain."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2492,6 +3101,9 @@ coco:CC00157 a skos:Concept;
 
 coco:CC00158 a skos:Concept;
   dcterms:modified "2026-12-21T01:25:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Directoire waistline"@en,
+    "Empire waistline"@en;
   skos:definition
     "waistline under the bust, above the natural waist"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2708,6 +3320,33 @@ coco:CC00171 a skos:Concept;
 
 coco:CC00172 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Taschentuch"@de,
+    "Taschentücher"@de,
+    "μαντίλι χειρός"@el,
+    "μαντίλια χειρός"@el,
+    "handkerchief"@en,
+    "handkerchiefs"@en,
+    "handkerchieves"@en,
+    "pañuelo"@es,
+    "pañuelo de bolsillo"@es,
+    "mouchoir"@fr,
+    "mouchoirs"@fr,
+    "ממחטה"@he,
+    "ממחטות"@he,
+    "fazzoletti"@it,
+    "fazzoletto"@it,
+    "neusdoeken"@nl,
+    "snotlappen"@nl,
+    "zakdoek"@nl,
+    "zakdoeken"@nl,
+    "maramica"@sr,
+    "maramice"@sr,
+    "手帕"@zh-hant,
+    "紙巾"@zh-hant,
+    "shǒu pà"@zh-latn-pinyin-x-hanyu,
+    "shou pa"@zh-latn-pinyin-x-notone,
+    "shou p'a"@zh-latn-wadegile;
   skos:definition
     "Pieces of cloth, usually square, varying in size and material, carried for usefulness or as a costume accessory."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2759,6 +3398,29 @@ coco:CC00175 a skos:Concept;
 
 coco:CC00176 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "μπάσκα"@el,
+    "μπάσκες"@el,
+    "peplum"@en,
+    "peplums"@en,
+    "peplo"@es,
+    "peplos"@es,
+    "basque"@fr,
+    "basques"@fr,
+    "בד מתנפנף"@he,
+    "פפלום"@he,
+    "pepli"@it,
+    "peplo"@it,
+    "schootje"@nl,
+    "schootjes"@nl,
+    "peplum"@sr,
+    "peplumi"@sr,
+    "裙狀短襬"@zh-hant,
+    "裙腰剪接片"@zh-hant,
+    "裝飾性褶襞"@zh-hant,
+    "qún yāo jiǎn jiē piàn"@zh-latn-pinyin-x-hanyu,
+    "qun yao jian jie pian"@zh-latn-pinyin-x-notone,
+    "ch'ün yao chien chieh p'ien"@zh-latn-wadegile;
   skos:definition
     "Short, skirtlike sections of a costume attached at the waistline, such as on a bodice or jacket, and usually extending to cover the hips."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2797,6 +3459,23 @@ coco:CC00178 a skos:Concept;
 
 coco:CC00179 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Sarong"@de,
+    "Sarongs"@de,
+    "σαρόνγκ"@el,
+    "sarong"@en,
+    "sarongs"@en,
+    "sarong"@es,
+    "sarongs"@es,
+    "sarong"@fr,
+    "sarongs"@fr,
+    "סארונג"@he,
+    "סארונגים"@he,
+    "sarong"@it,
+    "sarong"@nl,
+    "sarongs"@nl,
+    "sarong"@sr,
+    "saronzi"@sr;
   skos:definition
     "Main garments formed by wrapping a strip of cloth around the lower part of the body. Worn chiefly by men and women of the Malay Archipelago and the Pacific Islands. Also, similar often preformed garments worn by Western women."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2815,6 +3494,22 @@ coco:CC00179 a skos:Concept;
 
 coco:CC00180 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "φούστα pencil"@el,
+    "φούστες pencil"@el,
+    "pencil skirt"@en,
+    "pencil skirts"@en,
+    "jupe crayon"@fr,
+    "jupe fourreau"@fr,
+    "jupes crayons"@fr,
+    "חצאיות עיפרון"@he,
+    "חצאית עיפרון"@he,
+    "gonna a tubo"@it,
+    "gonne a tubo"@it,
+    "kokerrok"@nl,
+    "kokerrokken"@nl,
+    "pencil suknja"@sr,
+    "pencil suknje"@sr;
   skos:definition
     "Close-fitting straight-cut skirts, usually with the hemline at or below the knee."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2900,6 +3595,7 @@ coco:CC00185 a skos:Concept;
 
 coco:CC00186 a skos:Concept;
   dcterms:modified "2026-12-21T01:09:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel "maxi length"@en;
   skos:definition
     "hem ending at the ankle, a few inches above the floor"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2915,6 +3611,7 @@ coco:CC00186 a skos:Concept;
 
 coco:CC00187 a skos:Concept;
   dcterms:modified "2026-12-21T01:09:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel "full length"@en;
   skos:definition
     "hem ending at the floor"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2960,6 +3657,27 @@ coco:CC00189 a skos:Concept;
 
 coco:CC00190 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "φόρεμα μάξι"@el,
+    "φορέματα μάξι"@el,
+    "dresses, maxi"@en,
+    "maxi (dress)"@en,
+    "maxi dress"@en,
+    "maxi dresses"@en,
+    "maxidress"@en,
+    "maxis (maxi dresses)"@en,
+    "robe longue"@fr,
+    "robes longues"@fr,
+    "שמלות מקסי"@he,
+    "שמלת מקסי"@he,
+    "maxi abiti"@it,
+    "maxi abito"@it,
+    "maxi-jurk"@nl,
+    "maxi-jurken"@nl,
+    "duga haljina"@sr,
+    "duge haljine"@sr,
+    "maksi haljina"@sr,
+    "maksi haljine"@sr;
   skos:definition
     "Dresses with long skirts."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2975,6 +3693,10 @@ coco:CC00190 a skos:Concept;
 
 coco:CC00191 a skos:Concept;
   dcterms:modified "2026-12-21T01:15:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "ballerina length"@en,
+    "midi length"@en,
+    "waltz length"@en;
   skos:definition
     "hem ending at the middle of the calf: longer than knee length but shorter than ankle length"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -2990,6 +3712,9 @@ coco:CC00191 a skos:Concept;
 
 coco:CC00192 a skos:Concept;
   dcterms:modified "2026-12-21T01:13:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "micro length"@en,
+    "mini length"@en;
   skos:definition
     "hem ending at the middle of the thigh: shorter than above knee length"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -3005,6 +3730,13 @@ coco:CC00192 a skos:Concept;
 
 coco:CC00193 a skos:Concept;
   dcterms:modified "2024-06-19T20:54:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "dresses, midi"@en,
+    "midi (dress)"@en,
+    "midi dress"@en,
+    "midi dresses"@en,
+    "midis (dresses)"@en,
+    "robe mi-longue"@fr;
   skos:definition
     "Dresses of intermediate length. They are longer than mini dresses but shorter than maxi dresses, usually extending to mid-calf."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -3020,6 +3752,29 @@ coco:CC00193 a skos:Concept;
 
 coco:CC00194 a skos:Concept;
   dcterms:modified "2026-12-21T00:19:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Schleppe"@de,
+    "Schleppen"@de,
+    "ουρά φορέματος"@el,
+    "ουρές φορεμάτων"@el,
+    "train (costume component)"@en,
+    "trains (costume components)"@en,
+    "traîne"@fr,
+    "traînes"@fr,
+    "שובל"@he,
+    "שובלים"@he,
+    "strascici"@it,
+    "strascico"@it,
+    "sleep"@nl,
+    "slepen (kledingonderdelen)"@nl,
+    "šlep"@sr,
+    "šlepovi"@sr,
+    "拖裙"@zh-hant,
+    "裙裾"@zh-hant,
+    "裙襬"@zh-hant,
+    "qún jū"@zh-latn-pinyin-x-hanyu,
+    "qun ju"@zh-latn-pinyin-x-notone,
+    "ch'ün chü"@zh-latn-wadegile;
   skos:definition
     "Extended parts of a skirt, gown, or state robe that lie on the floor and trail behind the wearer, either separate or attached."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -3112,6 +3867,19 @@ coco:CC00198 a skos:Concept;
 
 coco:CC00199 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "stay (costume component)"@en,
+    "stays (costume components)"@en,
+    "tirante (componente de vestuario)"@es,
+    "tirantes (componente de vestuario)"@es,
+    "balein"@nl,
+    "baleinen"@nl,
+    "拉條"@zh-hant,
+    "撐條"@zh-hant,
+    "束條"@zh-hant,
+    "chēng tiáo"@zh-latn-pinyin-x-hanyu,
+    "cheng tiao"@zh-latn-pinyin-x-notone,
+    "ch'eng t'iao"@zh-latn-wadegile;
   skos:definition
     "strip of rigid material used to stiffen corsets, bodices, collars, or other types of costume"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -4078,6 +4846,40 @@ coco:CC00251 a skos:Concept;
 
 coco:CC00252 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Hemdkleid"@de,
+    "Hemdkleider"@de,
+    "σεμιζιέ"@el,
+    "chemise dress"@en,
+    "chemise dresses"@en,
+    "chemise frocks"@en,
+    "chemise gowns"@en,
+    "chemises (dresses)"@en,
+    "dresses, chemise"@en,
+    "frocks"@en,
+    "robe en chemise"@es,
+    "vestido camisero"@es,
+    "vestido-camisa"@es,
+    "vestidos camiseros"@es,
+    "robe chemisier"@fr,
+    "robe housse"@fr,
+    "robe-chemisier"@fr,
+    "robes chemisiers"@fr,
+    "robes-chemisiers"@fr,
+    "שמלות חולצה"@he,
+    "שמלת חולצה"@he,
+    "doorknoopjurk"@nl,
+    "doorknoopjurken"@nl,
+    "hemdjurk"@nl,
+    "hemdjurken"@nl,
+    "košulja-haljina"@sr,
+    "košulja-haljine"@sr,
+    "布袋裝"@zh-hant,
+    "無腰身寬鬆女裝"@zh-hant,
+    "直筒連身裙"@zh-hant,
+    "zhí tǒng lián shēn qún"@zh-latn-pinyin-x-hanyu,
+    "zhi tong lian shen qun"@zh-latn-pinyin-x-notone,
+    "chih t'ung lien shen ch'ün"@zh-latn-wadegile;
   skos:definition
     "Dresses which hang straight from the shoulders, sometimes tapering slightly at hips."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5341,6 +6143,42 @@ coco:CC00322 a skos:Concept;
 
 coco:CC00323 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Mantelkleid"@de,
+    "Mantelkleider"@de,
+    "επενδύτες"@el,
+    "επενδύτης"@el,
+    "coat-dress"@en-gb,
+    "coat-dresses"@en-gb,
+    "coat dresses"@en-us,
+    "coatdress"@en-us,
+    "coatdresses"@en-us,
+    "dresses, coat"@en-us,
+    "coatdress"@en,
+    "traje abrigo"@es,
+    "vestido abrigo"@es,
+    "vestidos abrigo"@es,
+    "robe manteau"@fr,
+    "robe-manteau"@fr,
+    "robes manteaux"@fr,
+    "שמלות מעיל"@he,
+    "שמלת מעיל"@he,
+    "robe manteau"@it,
+    "doorknoopjurk"@nl,
+    "doorknoopjurken"@nl,
+    "jasjurk"@nl,
+    "jasjurken"@nl,
+    "robe manteau"@nl,
+    "robe manteaus"@nl,
+    "kaput-haljina"@sr,
+    "kaput-haljine"@sr,
+    "外套式女裝"@zh-hant,
+    "洋裝大衣"@zh-hant,
+    "洋裝式風衣"@zh-hant,
+    "風衣洋裝"@zh-hant,
+    "yáng zhuāng dà yī"@zh-latn-pinyin-x-hanyu,
+    "yang zhuang da yi"@zh-latn-pinyin-x-notone,
+    "yang chuang ta i"@zh-latn-wadegile;
   skos:definition
     "Tailored dresses styled like a coat and generally worn without an outer garment."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5396,6 +6234,19 @@ coco:CC00326 a skos:Concept;
 
 coco:CC00327 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "engageante"@en,
+    "engageantes"@en,
+    "engageants"@en,
+    "engageante"@es,
+    "engageantes"@es,
+    "engageante"@nl,
+    "engageantes"@nl,
+    "皺褶袖口"@zh-hant,
+    "花邊內袖"@zh-hant,
+    "huā biān nèi xiù"@zh-latn-pinyin-x-hanyu,
+    "hua bian nei xiu"@zh-latn-pinyin-x-notone,
+    "hua pien nei hsiu"@zh-latn-wadegile;
   skos:definition
     "tiered sleeve ruffles of lace or other cloth that serve as cuffs, or detachable undersleeves edged with lace or embroidery"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5441,6 +6292,17 @@ coco:CC00333 a skos:Concept;
 
 coco:CC00334 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Dolman"@de,
+    "Dolmane"@de,
+    "dolman (mantle)"@en,
+    "dolman jacket"@en,
+    "dolmans (mantles)"@en,
+    "dolmán"@es,
+    "dolmanes"@es,
+    "dolman"@fr,
+    "dolman (mantel)"@nl,
+    "dolmans (mantels)"@nl;
   skos:definition
     "Mantles with a sleeve cut all in one with the side piece and hanging loose; sometimes made in the form of a sling."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5456,6 +6318,37 @@ coco:CC00334 a skos:Concept;
 
 coco:CC00335 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Kleid (Kleidungsstück)"@de,
+    "Kleider (Kleidungsstücke)"@de,
+    "φόρεμα"@el,
+    "φορέματα"@el,
+    "dress (garment)"@en,
+    "dresses (garments)"@en,
+    "vestido"@es,
+    "vestidos"@es,
+    "robe (dress)"@fr,
+    "robes (dresses)"@fr,
+    "שמלה"@he,
+    "שמלות"@he,
+    "abiti (dresses)"@it,
+    "abito (dress)"@it,
+    "japon"@nl,
+    "japonnen"@nl,
+    "jurk"@nl,
+    "jurken"@nl,
+    "kleden (japonnen)"@nl,
+    "klederen (japonnen)"@nl,
+    "kleed (japon)"@nl,
+    "haljina"@sr,
+    "haljine"@sr,
+    "洋裝"@zh-hant,
+    "連衣裙 (服裝)"@zh-hant,
+    "連裙裝"@zh-hant,
+    "連身裙"@zh-hant,
+    "lián yī qún"@zh-latn-pinyin-x-hanyu,
+    "lian yi qun"@zh-latn-pinyin-x-notone,
+    "lien i ch'ün"@zh-latn-wadegile;
   skos:definition
     "Main garments for women, children, or infants consisting of a bodice and skirt made in one or more pieces"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5474,6 +6367,37 @@ coco:CC00335 a skos:Concept;
 
 coco:CC00336 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Mieder"@de,
+    "μπούστοι"@el,
+    "μπούστος"@el,
+    "τζάκοι"@el,
+    "τζάκος"@el,
+    "bodice"@en,
+    "bodices"@en,
+    "corpiño"@es,
+    "corpiños"@es,
+    "corsage"@fr,
+    "corsages"@fr,
+    "לבביות"@he,
+    "לבבית"@he,
+    "לסוטה"@he,
+    "corpetti"@it,
+    "corpetto"@it,
+    "keurslijfje"@nl,
+    "keurslijfjes"@nl,
+    "lijfje"@nl,
+    "lijfjes"@nl,
+    "rijglijfje"@nl,
+    "rijglijfjes"@nl,
+    "gornji delovi haljine"@sr,
+    "gornji deo haljine"@sr,
+    "女用緊身馬甲"@zh-hant,
+    "婦女緊身胸衣"@zh-hant,
+    "婦女緊身馬甲"@zh-hant,
+    "fù nǚ jǐn shēn xiōng yī"@zh-latn-pinyin-x-hanyu,
+    "fu nü jin shen xiong yi"@zh-latn-pinyin-x-notone,
+    "fu nü chin shen hsiung i"@zh-latn-wadegile;
   skos:definition
     "Originally, tight fitting, sleeveless garments for the torso and bust, quilted and strengthened with whalebone, worn chiefly by women, but also by men. Bodices were typically cross-laced at the side or back, and worn over a blouse or chemise. The term comes from \"a pair of bodies,\" the use of the plural referring to the fact that the garment was made in two pieces laced together. The term also now refers to the generally tight-fitting upper part of a woman's dress or to any tight-fitting outer vest or waistcoat"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5489,6 +6413,29 @@ coco:CC00336 a skos:Concept;
 
 coco:CC00337 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Bluse"@de,
+    "Blusen"@de,
+    "μπλούζα"@el,
+    "μπλούζες"@el,
+    "μπόλκα"@el,
+    "μπόλκες"@el,
+    "blouse (main garment)"@en,
+    "blouses (main garments)"@en,
+    "blusa"@es,
+    "blusas"@es,
+    "blouse"@fr,
+    "blouses"@fr,
+    "חולצה"@he,
+    "חולצות"@he,
+    "blusa"@it,
+    "bluse"@it,
+    "bloes"@nl,
+    "bloezen"@nl,
+    "blouse (bovenkleding)"@nl,
+    "blouses (bovenkleding)"@nl,
+    "bluza"@sr,
+    "bluze"@sr;
   skos:definition
     "Main garments for the upper body, usually lightweight and loose-fitting, made with or without sleeves and worn over or tucked in the waistband of a skirt or trousers, especially by workmen, peasants and artists. Also, women's garments cut in the style of a man's classic, tailored-cut shirt, having a notch collar, collar band, front placket opening, and usually long sleeves with cuffs"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5519,6 +6466,36 @@ coco:CC00338 a skos:Concept;
 
 coco:CC00339 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Jacke"@de,
+    "Jacken"@de,
+    "ζακέτα"@el,
+    "ζακέτες"@el,
+    "σακάκι"@el,
+    "σακάκια"@el,
+    "jacket (garment)"@en-us,
+    "johns (jackets)"@en-us,
+    "jacket (short coat)"@en,
+    "jackets (short coats)"@en,
+    "jacks (jackets)"@en,
+    "chaqueta"@es,
+    "chaquetas"@es,
+    "veste"@fr,
+    "vestes"@fr,
+    "veston"@fr,
+    "vestons"@fr,
+    "מעיל קצר"@he,
+    "מעילים קצרים"@he,
+    "giacca"@it,
+    "giacche"@it,
+    "jack"@nl,
+    "jacks"@nl,
+    "jasje"@nl,
+    "jasjes"@nl,
+    "jakna"@sr,
+    "jakne"@sr,
+    "sako"@sr,
+    "sakoi"@sr;
   skos:definition
     "A short coat for the upper body made in various forms and lengths but usually no lower than the waist; worn separately or as part of a suit. Also, similar outer garments worn for warmth or protection from the weather."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5537,6 +6514,28 @@ coco:CC00339 a skos:Concept;
 
 coco:CC00340 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Hemd"@de,
+    "Hemden"@de,
+    "Shirt"@de,
+    "Shirts"@de,
+    "πουκάμισα"@el,
+    "πουκάμισο"@el,
+    "shirt (main garment)"@en,
+    "shirts (main garments)"@en,
+    "camisa"@es,
+    "camisas"@es,
+    "chemise"@fr,
+    "chemises"@fr,
+    "חולצה"@he,
+    "חולצות"@he,
+    "camice"@it,
+    "camicia"@it,
+    "camicie"@it,
+    "overhemd"@nl,
+    "overhemden"@nl,
+    "košulja"@sr,
+    "košulje"@sr;
   skos:definition
     "Generally refers to various types of main garments for the upper body, made with or without sleeves and worn over or tucked in the waistband of a skirt, trousers, or the like. Usually having a collar, which may be detachable, often a front opening, and sometimes pockets. Specifically often refers to an article of male attire with long sleeves terminating in wristbands or cuffs. It originally referred to undergarments for the upper part of the body, made of linen, calico, flannel, silk, or other washable material; originally always worn next to the skin."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5552,6 +6551,26 @@ coco:CC00340 a skos:Concept;
 
 coco:CC00341 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Rock"@de,
+    "Röcke"@de,
+    "φούστα"@el,
+    "φούστες"@el,
+    "skirt (garment)"@en,
+    "skirts (garments)"@en,
+    "falda (prenda principal)"@es,
+    "pollera"@es,
+    "saya"@es,
+    "jupe (garment)"@fr,
+    "jupes (garments)"@fr,
+    "חצאיות"@he,
+    "חצאית"@he,
+    "gonna"@it,
+    "gonne"@it,
+    "rok"@nl,
+    "rokken"@nl,
+    "suknja"@sr,
+    "suknje"@sr;
   skos:definition
     "Main garments of varying length extending from the waist or hip and covering a part of the lower body. Also, the lower part of a dress, coat, or other garment."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5570,6 +6589,35 @@ coco:CC00341 a skos:Concept;
 
 coco:CC00342 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "κοστούμι"@el,
+    "κοστούμια"@el,
+    "suit (main garment)"@en,
+    "suits (main garments)"@en,
+    "traje"@es,
+    "traje sastre"@es,
+    "trajes"@es,
+    "costume"@fr,
+    "costumes"@fr,
+    "חליפה"@he,
+    "חליפות"@he,
+    "completi"@it,
+    "completo (da uomo)"@it,
+    "kostuum"@nl,
+    "kostuums"@nl,
+    "pak (kleding)"@nl,
+    "pakken (kleding)"@nl,
+    "kostim"@sr,
+    "kostimi"@sr,
+    "odela"@sr,
+    "odelo"@sr,
+    "套裝 (主要服裝)"@zh-hant,
+    "正式服裝"@zh-hant,
+    "西服"@zh-hant,
+    "西裝"@zh-hant,
+    "tào zhuāng"@zh-latn-pinyin-x-hanyu,
+    "tao zhuang"@zh-latn-pinyin-x-notone,
+    "t'ao chuang"@zh-latn-wadegile;
   skos:definition
     "Sets of two or more garments made to harmonize or match in color. Also, any costume designed to be worn for a special purpose or under particular conditions, such as a space suit or a snowsuit"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5588,6 +6636,34 @@ coco:CC00342 a skos:Concept;
 
 coco:CC00343 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Jumper"@de,
+    "Sweater"@de,
+    "μπλούζα με μανίκια"@el,
+    "μπλούζες με μανίκια"@el,
+    "φούτερ"@el,
+    "jumpers (sweaters)"@en-gb,
+    "sweater"@en-us,
+    "sweaters"@en-us,
+    "sweater"@en,
+    "chomba"@es,
+    "chompa"@es,
+    "jersey"@es,
+    "suéter"@es,
+    "suéters"@es,
+    "chandail"@fr,
+    "sweater"@fr,
+    "sweaters"@fr,
+    "אפודה"@he,
+    "אפודות"@he,
+    "jumper"@nl,
+    "jumpers"@nl,
+    "sweater"@nl,
+    "sweaters"@nl,
+    "trui"@nl,
+    "truien"@nl,
+    "džemper"@sr,
+    "džemperi"@sr;
   skos:definition
     "Knitted or crocheted garments worn on the upper body which extend to the waist or below."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5606,6 +6682,22 @@ coco:CC00343 a skos:Concept;
 
 coco:CC00344 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Hose"@de,
+    "Hosen"@de,
+    "παντελόνι"@el,
+    "παντελόνια"@el,
+    "pants (trousers)"@en,
+    "trousers"@en,
+    "pantalón"@es,
+    "pantalon"@fr,
+    "pantalons"@fr,
+    "מכנסיים"@he,
+    "pantalone"@it,
+    "pantaloni"@it,
+    "broek"@nl,
+    "broeken"@nl,
+    "pantalone"@sr;
   skos:definition
     "Exposed bifurcated garments which extend from waist or hips to the ankle or sometimes to the knee or just below."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5624,6 +6716,32 @@ coco:CC00344 a skos:Concept;
 
 coco:CC00345 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Unterwäsche"@de,
+    "εσώρουχα"@el,
+    "εσώρουχο"@el,
+    "underclothes"@en,
+    "underclothing"@en,
+    "undergarment"@en,
+    "undergarments"@en,
+    "underlinens"@en,
+    "underthings"@en,
+    "underwear"@en,
+    "ropa interior"@es,
+    "sous-vêtements"@fr,
+    "תחתונים"@he,
+    "biancheria intima"@it,
+    "ondergoed"@nl,
+    "onderkleding"@nl,
+    "donji veš"@sr,
+    "內著"@zh-hant,
+    "內衣"@zh-hant,
+    "襯衣"@zh-hant,
+    "貼身衣"@zh-hant,
+    "貼身衣服"@zh-hant,
+    "nèi yī"@zh-latn-pinyin-x-hanyu,
+    "nei yi"@zh-latn-pinyin-x-notone,
+    "nei i"@zh-latn-wadegile;
   skos:definition
     "Garments worn beneath main garments, usually next to the skin."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5645,6 +6763,17 @@ coco:CC00345 a skos:Concept;
 
 coco:CC00346 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Top"@de,
+    "Tops"@de,
+    "vest (garment)"@en-us,
+    "vests (garments)"@en-us,
+    "justillo (prenda principal)"@es,
+    "justillos (prenda principal)"@es,
+    "gilet habillé"@fr,
+    "אפודה"@he,
+    "vest (kleding)"@nl,
+    "vesten (kleding)"@nl;
   skos:definition
     "Close-fitting main garments extending to the waist or just below. Sleeveless and usually collarless, and often having buttons or pockets. For close-fitting main garments extending below the waistline that are usually front-buttoning and may have sleeves, that are worn over a shirt and under a coat or jacket, use \"waistcoats.\""@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5786,6 +6915,14 @@ coco:CC00355 a skos:Concept;
 
 coco:CC00356 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "oversleeve"@en,
+    "oversleeves"@en,
+    "oversleeve"@es,
+    "oversleeves"@es,
+    "fausse manche"@fr,
+    "overmouw"@nl,
+    "overmouwen"@nl;
   skos:definition
     "sleeve worn over another sleeve, often of fur, sometimes with a matching collar or partlet"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5804,6 +6941,28 @@ coco:CC00356 a skos:Concept;
 
 coco:CC00357 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "μανίκι παγόδα"@el,
+    "μανίκια παγόδα"@el,
+    "pagoda sleeve"@en,
+    "pagoda sleeves"@en,
+    "sleeves, pagoda"@en,
+    "pagoda sleeve"@es,
+    "pagoda sleeves"@es,
+    "manche pagode"@fr,
+    "manches pagode"@fr,
+    "שרוול פגודה"@he,
+    "שרוולי פגודה"@he,
+    "manica a pagoda"@it,
+    "maniche a pagoda"@it,
+    "pagodemouw"@nl,
+    "pagodemouwen"@nl,
+    "pagoda rukav"@sr,
+    "pagoda rukavi"@sr,
+    "寶塔袖"@zh-hant,
+    "bǎo tǎ xiù"@zh-latn-pinyin-x-hanyu,
+    "bao ta xiu"@zh-latn-pinyin-x-notone,
+    "pao t'a hsiu"@zh-latn-wadegile;
   skos:definition
     "wide flared sleeve"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5822,6 +6981,31 @@ coco:CC00357 a skos:Concept;
 
 coco:CC00358 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Ärmel"@de,
+    "μανίκι"@el,
+    "μανίκια"@el,
+    "sleeve (costume)"@en,
+    "sleeves (costume)"@en,
+    "manga"@es,
+    "mangas"@es,
+    "manche"@fr,
+    "manches"@fr,
+    "שרוול"@he,
+    "שרוולים"@he,
+    "(paio di) maniche"@it,
+    "manica"@it,
+    "maniche"@it,
+    "mouw"@nl,
+    "mouwen"@nl,
+    "rukav"@sr,
+    "rukavi"@sr,
+    "衣袖"@zh-hant,
+    "袖"@zh-hant,
+    "袖子"@zh-hant,
+    "xiù"@zh-latn-pinyin-x-hanyu,
+    "xiu"@zh-latn-pinyin-x-notone,
+    "hsiu"@zh-latn-wadegile;
   skos:definition
     "Shaped coverings for the arm. Originally made separate from the main garment and attached by lacing through eyelets at the shoulder; later, often made as component parts of garments."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5868,6 +7052,19 @@ coco:CC00363 a skos:Concept;
 
 coco:CC00364 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Damenkleidung"@de,
+    "Frauenkleidung"@de,
+    "γυναι��εία ενδύματα"@el,
+    "ladies' wear"@en,
+    "women's costume"@en,
+    "womenswear"@en,
+    "habillement féminin"@fr,
+    "בגדי נשים"@he,
+    "indumenti da donna"@it,
+    "dameskleding"@nl,
+    "vrouwenkleding"@nl,
+    "ženski kostim"@sr;
   skos:definition
     "Clothing designed for or worn by women; often used in commercial contexts."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5886,6 +7083,18 @@ coco:CC00364 a skos:Concept;
 
 coco:CC00365 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Herrenkleidung"@de,
+    "Männerkleidung"@de,
+    "ανδρικά ενδύματα"@el,
+    "men's costume"@en,
+    "menswear"@en,
+    "habillement mascuin"@fr,
+    "בגדי גברים"@he,
+    "indumenti da uomo"@it,
+    "herenkleding"@nl,
+    "mannenkleding"@nl,
+    "muški kostim"@sr;
   skos:definition
     "Clothing designed for or worn by men; often used in commercial contexts."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5904,6 +7113,18 @@ coco:CC00365 a skos:Concept;
 
 coco:CC00366 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "ένδυμα unisex"@el,
+    "ενδύματα unisex"@el,
+    "clothing, unisex"@en,
+    "unisex clothing"@en,
+    "unisex costume"@en,
+    "costume mixte"@fr,
+    "בגדי יוניסקס"@he,
+    "indumenti unisex"@it,
+    "uniseks kleding"@nl,
+    "unisekskleding"@nl,
+    "uniseks kostim"@sr;
   skos:definition
     "General term for clothing designed for or suitable for either males or females."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5922,6 +7143,29 @@ coco:CC00366 a skos:Concept;
 
 coco:CC00367 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "ενισχύσεις μανικιών"@el,
+    "ενίσχυση μανικιών"@el,
+    "half sleeves"@en,
+    "sleeve supports"@en,
+    "sleeves, half"@en,
+    "under sleeves"@en,
+    "undersleeve"@en,
+    "undersleeves"@en,
+    "undersleeve"@es,
+    "undersleeves"@es,
+    "sous-manche"@fr,
+    "sous-manches"@fr,
+    "שרוולים תחתיים"@he,
+    "ondermouw"@nl,
+    "ondermouwen"@nl,
+    "držači za rukave"@sr,
+    "內袖"@zh-hant,
+    "小袖"@zh-hant,
+    "襯袖"@zh-hant,
+    "chèn xiù"@zh-latn-pinyin-x-hanyu,
+    "chen xiu"@zh-latn-pinyin-x-notone,
+    "ch'en hsiu"@zh-latn-wadegile;
   skos:definition
     "separate lightweight sleeve worn under another sleeve and showing through or extending beyond it"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5940,6 +7184,16 @@ coco:CC00367 a skos:Concept;
 
 coco:CC00368 a skos:Concept;
   dcterms:modified "2026-11-25T05:27:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "καθημερινά ενδύματα"@el,
+    "καθημερινό ένδυμα"@el,
+    "day wear"@en,
+    "daywear"@en,
+    "tenue de jour"@fr,
+    "בגדי יום יום"@he,
+    "abbigliamento da giorno"@it,
+    "dagkleding"@nl,
+    "dnevna odeća"@sr;
   skos:definition
     "Articles of clothing suitable for casual wear during the day, in contrast to formal wear suitable for evening events."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5958,6 +7212,9 @@ coco:CC00368 a skos:Concept;
 
 coco:CC00369 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "dinner dress"@en,
+    "dinerkleding"@nl;
   skos:definition
     "Mode of dress for a fashionable women in the 19th and 20th centuries; dinner dress is less formal than evening wear, ensembles often include sleeves, or open decolletage."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5973,6 +7230,28 @@ coco:CC00369 a skos:Concept;
 
 coco:CC00370 a skos:Concept;
   dcterms:modified "2026-11-09T04:25:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "βραδινά ενδύματα"@el,
+    "βραδινό ένδυμα"@el,
+    "clothes, evening"@en,
+    "dress, evening (concept)"@en,
+    "evening clothes"@en,
+    "evening dress (concept)"@en,
+    "evening wear"@en,
+    "traje de noche (concepto relacionado con cultura)"@es,
+    "tenue de soirée"@fr,
+    "tenues de soirée"@fr,
+    "ביגוד ערב"@he,
+    "abbigliamento da sera"@it,
+    "avonddracht"@nl,
+    "avonddrachten"@nl,
+    "avondkleding"@nl,
+    "odeća za veče"@sr,
+    "večernja odeća"@sr,
+    "晚禮服"@zh-hant,
+    "wǎn lǐ fú"@zh-latn-pinyin-x-hanyu,
+    "wan li fu"@zh-latn-pinyin-x-notone,
+    "wan li fu"@zh-latn-wadegile;
   skos:definition
     "Manner of dressing required by custom or etiquette for formal or semiformal evening occasions."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -5991,6 +7270,32 @@ coco:CC00370 a skos:Concept;
 
 coco:CC00371 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "akademische Tracht"@de,
+    "akademische Trachten"@de,
+    "Talar (akademisch)"@de,
+    "Talare (akademisch)"@de,
+    "Tracht. akademische"@de,
+    "ακαδημαϊκά ενδύματα"@el,
+    "ακαδημαϊκό ένδυμα"@el,
+    "academic apparel"@en,
+    "academic costume"@en,
+    "academic dress"@en,
+    "costume académique"@fr,
+    "costumes universitaires"@fr,
+    "robe universitaire"@fr,
+    "תלבושות אקדמיות"@he,
+    "תלבושת אקדמית"@he,
+    "abbigliamento accademico"@it,
+    "academisch kostuum"@nl,
+    "academische kledij"@nl,
+    "academische toga"@nl,
+    "academische toga's"@nl,
+    "akademska odora"@sr,
+    "學位服"@zh-hant,
+    "xué wèi fú"@zh-latn-pinyin-x-hanyu,
+    "xue wei fu"@zh-latn-pinyin-x-notone,
+    "hsüeh wei fu"@zh-latn-wadegile;
   skos:definition
     "Refers to the various costumes worn by university and collegiate faculty, administrators, and graduating students at graduation ceremonies and other special occasions. The most common element of academic costume is the gown, a tradition dating to the Middle Ages. Decorative hoods and various caps, including the mortarboard, are other common elements of academic costume. Trimmings of various colors may be used to refer to different disciplines of study."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6009,6 +7314,23 @@ coco:CC00371 a skos:Concept;
 
 coco:CC00372 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Uniform (Militär)"@de,
+    "Uniformen (Militär)"@de,
+    "costume, military"@en,
+    "military costume"@en,
+    "military uniform"@en,
+    "military uniforms"@en,
+    "uniforms, military"@en,
+    "uniforme militar"@es,
+    "uniformes militares"@es,
+    "uniforme militaire"@fr,
+    "militair uniform"@nl,
+    "militaire uniformen"@nl,
+    "軍服"@zh-hant,
+    "jūn fú"@zh-latn-pinyin-x-hanyu,
+    "jun fu"@zh-latn-pinyin-x-notone,
+    "chün fu"@zh-latn-wadegile;
   skos:definition
     "Uniforms intended for those in the armed forces."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6027,6 +7349,18 @@ coco:CC00372 a skos:Concept;
 
 coco:CC00373 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "clothes, morning"@en,
+    "dress, morning"@en,
+    "morning clothes"@en,
+    "morning dress"@en,
+    "traje de mañana"@es,
+    "in jacquet"@nl,
+    "jacquet (dracht)"@nl,
+    "晨裝"@zh-hant,
+    "chén zhuāng"@zh-latn-pinyin-x-hanyu,
+    "chen zhuang"@zh-latn-pinyin-x-notone,
+    "ch'en chuang"@zh-latn-wadegile;
   skos:definition
     "Formal daytime dress for men; also, during the 19th century, women's dress appropriate for wear in the morning."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6042,6 +7376,24 @@ coco:CC00373 a skos:Concept;
 
 coco:CC00374 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Trauerkleidung"@de,
+    "ένδυμα πένθους"@el,
+    "ενδύματα πένθους"@el,
+    "dress, mourning"@en,
+    "mourning clothing"@en,
+    "mourning dress"@en,
+    "mourning garments"@en,
+    "tenue de deuil"@fr,
+    "vêtements de deuil"@fr,
+    "בגד אבלות"@he,
+    "בגדי אבלות"@he,
+    "abbigliamento da lutto"@it,
+    "rouwdracht"@nl,
+    "rouwdrachten"@nl,
+    "rouwgoet"@nl,
+    "rouwkleding"@nl,
+    "crnina"@sr;
   skos:definition
     "Clothes or draperies customarily indicative of bereavement, often donned during a period designated for the conventional or ceremonial manifestation of sorrow."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6065,6 +7417,21 @@ coco:CC00375 a skos:Concept;
 
 coco:CC00376 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "μαθητικές στολές"@el,
+    "μαθητική στολή"@el,
+    "school uniform"@en,
+    "school uniforms"@en,
+    "uniforme d'écolier"@fr,
+    "uniformes d'écolier"@fr,
+    "תלבושות בית ספר"@he,
+    "תלבושת בית ספר"@he,
+    "divisa di scuola"@it,
+    "divise di scuola"@it,
+    "schooluniform"@nl,
+    "schooluniformen"@nl,
+    "školska uniforma"@sr,
+    "školske uniforme"@sr;
   skos:definition
     "Uniforms for school children, which are often made mandatory. School uniform designs vary, but may consist of a jacket and a skirt or a pair of pants, a collared shirt and a type of neckwear. Originally these may have been inspired by formal wear, military, or marine uniforms."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6083,6 +7450,23 @@ coco:CC00376 a skos:Concept;
 
 coco:CC00377 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "στολές αθλητικές"@el,
+    "στολή αθλητική"@el,
+    "sports uniform"@en,
+    "sports uniforms"@en,
+    "uniform (sports clothing)"@en,
+    "uniforms, sports"@en,
+    "tenue de sport"@fr,
+    "tenues de sport"@fr,
+    "uniforme de sport"@fr,
+    "מדי ספורט"@he,
+    "divisa sportiva"@it,
+    "divise sportive"@it,
+    "sporttenue"@nl,
+    "uniform (sportkleding)"@nl,
+    "uniformen (sportkleding)"@nl,
+    "sportska odeća"@sr;
   skos:definition
     "Uniforms worn by sports teams and athletes."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6098,6 +7482,35 @@ coco:CC00377 a skos:Concept;
 
 coco:CC00378 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Uniform"@de,
+    "Uniformen"@de,
+    "στολές (επαγγελματικά ενδύματα)"@el,
+    "στολή (επαγγελματικό ένδυμα)"@el,
+    "uniform (professional wear)"@en,
+    "uniforms"@en,
+    "uniforme"@es,
+    "uniformes"@es,
+    "uniforme"@fr,
+    "uniformes"@fr,
+    "מדים"@he,
+    "תלבושות אחידות"@he,
+    "תלבושת אחידה"@he,
+    "divisa"@it,
+    "divise"@it,
+    "uniforme (abito da cerimonia)"@it,
+    "uniformi (abiti da cerimonia)"@it,
+    "uniform (ceremoniële kleding)"@nl,
+    "uniformen (ceremoniële kleding)"@nl,
+    "werkuniform"@nl,
+    "werkuniformen"@nl,
+    "ceremonijalna odežda"@sr,
+    "uniforma"@sr,
+    "uniforme"@sr,
+    "制服"@zh-hant,
+    "zhì fú"@zh-latn-pinyin-x-hanyu,
+    "zhi fu"@zh-latn-pinyin-x-notone,
+    "chih fu"@zh-latn-wadegile;
   skos:definition
     "Identifying garments or styles of dress worn by the members of a given profession, organization, or rank."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6116,6 +7529,42 @@ coco:CC00378 a skos:Concept;
 
 coco:CC00379 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Brautkleid"@de,
+    "Brautkleider"@de,
+    "Hochzeitskleid"@de,
+    "Hochzeitskleider"@de,
+    "νυφικά"@el,
+    "νυφικό"@el,
+    "bridal dresses"@en,
+    "bridal gowns"@en,
+    "dresses, wedding"@en,
+    "wedding costume (gowns)"@en,
+    "wedding dress"@en,
+    "wedding dresses"@en,
+    "wedding gowns"@en,
+    "wedding-gowns"@en,
+    "vestido de novia"@es,
+    "vestidos de novia"@es,
+    "robe de mariée"@fr,
+    "robe nuptiale"@fr,
+    "robes de mariée"@fr,
+    "שמלות כלה"@he,
+    "שמלת כלה"@he,
+    "vestiti da sposa"@it,
+    "vestito da sposa"@it,
+    "bruidsjapon"@nl,
+    "bruidsjaponnen"@nl,
+    "bruidsjurk"@nl,
+    "bruidsjurken"@nl,
+    "trouwjapon"@nl,
+    "trouwjaponnen"@nl,
+    "trouwjurk"@nl,
+    "trouwjurken"@nl,
+    "venčana haljina"@sr,
+    "venčane haljine"@sr,
+    "venčanica"@sr,
+    "venčanice"@sr;
   skos:definition
     "Dresses worn by brides during the wedding ceremony, in many styles and colors, often having a train."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6132,6 +7581,11 @@ coco:CC00379 a skos:Concept;
 
 coco:CC00380 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "clothes, work"@en,
+    "work clothes"@en,
+    "workclothes"@en,
+    "werkkleding"@nl;
   skos:definition
     "Clothing designed for or worn while working, differing in style depending upon the job, such as manual labor, crafts, or office work."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6343,6 +7797,29 @@ coco:CC00393 a skos:Concept;
 
 coco:CC00394 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Armabschluss"@de,
+    "Armabschlüß"@de,
+    "Armabschlüsse"@de,
+    "Manschette"@de,
+    "Manschetten"@de,
+    "μανσέτα"@el,
+    "μανσέτες"@el,
+    "cuff (costume component)"@en,
+    "cuffs (costume components)"@en,
+    "puño (componente de vestuario)"@es,
+    "puños (componentes de vestuario)"@es,
+    "manchette de chemise"@fr,
+    "poignet"@fr,
+    "poignets"@fr,
+    "חפת"@he,
+    "חפתים"@he,
+    "polsini"@it,
+    "polsino"@it,
+    "manchet (kledingaccessoire)"@nl,
+    "manchetten (kledingaccessoires)"@nl,
+    "manžetna"@sr,
+    "manžetne"@sr;
   skos:definition
     "Any of various folds or bands that serve as a finish or trimming on items of costume or costume accessories, such as on trousers, gloves, or boots. In a military context, sleeve cuffs may be employed to designate unit or rank. Includes those made as separate items in addition to those made as component parts of garments or costume accessories."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6361,6 +7838,26 @@ coco:CC00394 a skos:Concept;
 
 coco:CC00395 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "επωμίδα"@el,
+    "επωμίδες"@el,
+    "epaulette"@en-gb,
+    "epaulettes"@en-gb,
+    "epaulet"@en-us,
+    "epaulets"@en-us,
+    "epaulet"@en,
+    "epaulette"@en,
+    "charretera"@es,
+    "charreteras"@es,
+    "épaulette"@fr,
+    "épaulettes"@fr,
+    "כותפות"@he,
+    "כותפת"@he,
+    "spallina"@it,
+    "spalline"@it,
+    "epaulet"@nl,
+    "epauletten"@nl,
+    "epolete"@sr;
   skos:definition
     "Cloth straps, usually with fringe, worn at the shoulder on military uniforms to indicate rank, service, or unit and sometimes to retain shoulder belts or sashes. Also, similar ornamental straps adapted for civilian use."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6380,6 +7877,22 @@ coco:CC00395 a skos:Concept;
 
 coco:CC00396 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "facing (costume component)"@en,
+    "facings (costume components)"@en,
+    "forro exterior"@es,
+    "guarnición"@es,
+    "guarniciones"@es,
+    "slijtstuk"@nl,
+    "slijtstukken"@nl,
+    "內貼邊"@zh-hant,
+    "貼條"@zh-hant,
+    "貼邊 (服飾組件)"@zh-hant,
+    "鑲邊"@zh-hant,
+    "鑲邊兒"@zh-hant,
+    "tiē biān"@zh-latn-pinyin-x-hanyu,
+    "tie bian"@zh-latn-pinyin-x-notone,
+    "t'ieh pien"@zh-latn-wadegile;
   skos:definition
     "Linings applied to the edge of a garment for ornament or strengthening."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6398,6 +7911,29 @@ coco:CC00396 a skos:Concept;
 
 coco:CC00397 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Tasche (Kleidungsbestandteil)"@de,
+    "Taschen (Kleidungsbestandteil)"@de,
+    "τσέπες"@el,
+    "τσέπη"@el,
+    "pocket (costume component)"@en,
+    "pockets (costume components)"@en,
+    "bolsillo (componente de vestuario)"@es,
+    "bolsillos (componentes de vestuario)"@es,
+    "poche"@fr,
+    "poches"@fr,
+    "כיסים"@he,
+    "tasca"@it,
+    "tasche"@it,
+    "zak (kledingonderdeel)"@nl,
+    "zakken (kledingonderdelen)"@nl,
+    "džep"@sr,
+    "džepovi"@sr,
+    "口袋 (服飾組件)"@zh-hant,
+    "衣袋"@zh-hant,
+    "kǒu dài"@zh-latn-pinyin-x-hanyu,
+    "kou dai"@zh-latn-pinyin-x-notone,
+    "k'ou tai"@zh-latn-wadegile;
   skos:definition
     "Flat pouchlike components stitched into or onto a garment, accessible through a finished opening typically convenient to the hand."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6416,6 +7952,22 @@ coco:CC00397 a skos:Concept;
 
 coco:CC00398 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "pads, shoulder"@en,
+    "shoulder pad"@en,
+    "shoulder pads"@en,
+    "hombrera (accesorio para los hombros)"@es,
+    "hombreras (accesorio para los hombros)"@es,
+    "épaulière"@fr,
+    "paddings"@nl,
+    "schoudervulling"@nl,
+    "schoudervullingen"@nl,
+    "墊肩"@zh-hant,
+    "肩墊"@zh-hant,
+    "護肩"@zh-hant,
+    "diàn jiān"@zh-latn-pinyin-x-hanyu,
+    "dian jian"@zh-latn-pinyin-x-notone,
+    "tien chien"@zh-latn-wadegile;
   skos:definition
     "Pads, usually semicircular or triangular in shape, stitched or otherwise attached to the inside of a garment to shape, raise, or widen the shoulders."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6434,6 +7986,14 @@ coco:CC00398 a skos:Concept;
 
 coco:CC00399 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "waistband"@en,
+    "waistbands"@en,
+    "ceinture (waistband)"@fr,
+    "ceinture montée"@fr,
+    "ceintures (waistbands)"@fr,
+    "tailleband"@nl,
+    "taillebanden"@nl;
   skos:definition
     "Bands encircling the waist, especially as a part of a skirt or pair of trousers."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6452,6 +8012,12 @@ coco:CC00399 a skos:Concept;
 
 coco:CC00400 a skos:Concept;
   dcterms:modified "2026-11-20T22:38:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "wrist bands"@en,
+    "wristband"@en,
+    "wristbands"@en,
+    "manchet (kledingonderdeel)"@nl,
+    "manchetten (kledingonderdelen)"@nl;
   skos:definition
     "Bands on a sleeve, especially on a shirt sleeve, that cover the wrist."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6487,6 +8053,23 @@ coco:CC00401 a skos:Concept;
 
 coco:CC00402 a skos:Concept;
   dcterms:modified "2024-06-19T20:54:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Hauptbekleidung"@de,
+    "Hauptkleidungsstücke"@de,
+    "Oberbekleidung"@de,
+    "Oberbekleidungen"@de,
+    "βασικά ενδύματα"@el,
+    "βασικό ένδυμα"@el,
+    "garments, main"@en,
+    "main garment"@en,
+    "main garments"@en,
+    "prenda principal"@es,
+    "prendas principales"@es,
+    "vêtements principaux"@fr,
+    "בגדים עיקריים"@he,
+    "principali capi di vestiario"@it,
+    "bovenkleding"@nl,
+    "glavni odevni predmeti"@sr;
   skos:definition
     "Main layer of dress, usually exclusive of accessories."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6757,6 +8340,24 @@ coco:CC00419 a skos:Concept;
 
 coco:CC00420 a skos:Concept;
   dcterms:modified "2026-12-21T00:13:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Schlaghose"@de,
+    "Schlaghosen"@de,
+    "bell bottoms"@en,
+    "bell-bottom trousers"@en,
+    "bell-bottoms"@en,
+    "bottoms, bell"@en,
+    "trousers, bell-bottom"@en,
+    "pantalón acampanado"@es,
+    "pantalon à pattes d'éléphant"@fr,
+    "bell-bottoms"@nl,
+    "bellbottoms"@nl,
+    "soulbroeken"@nl,
+    "喇叭褲"@zh-hant,
+    "水兵褲子"@zh-hant,
+    "lǎ bā kù"@zh-latn-pinyin-x-hanyu,
+    "la ba ku"@zh-latn-pinyin-x-notone,
+    "la pa k'u"@zh-latn-wadegile;
   skos:definition
     "Trousers cut with fullness on both the outer and inner seams to give a flare at the hem. This style was popular in the 1960s and 1970s."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6775,11 +8376,45 @@ coco:CC00420 a skos:Concept;
 
 coco:CC00421 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "βράκα"@el,
+    "βράκες"@el,
+    "braies"@en,
+    "braie"@fr,
+    "braies"@fr,
+    "מכנס תחתון לגבר בימי הביניים"@he,
+    "braies"@nl,
+    "muške gaće"@sr;
   skos:prefLabel "braies"@en;
   skos:related <http://vocab.getty.edu/aat/300400621>.
 
 coco:CC00422 a skos:Concept;
   dcterms:modified "2026-12-21T00:09:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Kniehose"@de,
+    "Kniehosen"@de,
+    "μπουραζάνα"@el,
+    "μπουραζάνες"@el,
+    "παντελόνι (breeches)"@el,
+    "παντελόνια (breeches)"@el,
+    "breeches (trousers)"@en,
+    "breeches, knee"@en,
+    "knee breeches"@en,
+    "breeche (pantalón)"@es,
+    "calzas"@es,
+    "chausses"@fr,
+    "culotte"@fr,
+    "culottes"@fr,
+    "מכנסי ברך"@he,
+    "kniebroek"@nl,
+    "kniebroeken"@nl,
+    "čakšire"@sr,
+    "半長褲"@zh-hant,
+    "及膝褲"@zh-hant,
+    "馬褲 (褲子)"@zh-hant,
+    "ma kù"@zh-latn-pinyin-x-hanyu,
+    "ma ku"@zh-latn-pinyin-x-notone,
+    "ma k'u"@zh-latn-wadegile;
   skos:definition
     "Knee-length trousers commonly worn by men and boys in the 17th, 18th, and early 19th centuries."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6798,6 +8433,23 @@ coco:CC00422 a skos:Concept;
 
 coco:CC00423 a skos:Concept;
   dcterms:modified "2026-12-21T00:15:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Caprihose"@de,
+    "Caprihosen"@de,
+    "capri pants"@en,
+    "Capri pants"@en,
+    "Capris"@en,
+    "pants, Capri"@en,
+    "pantalón Capri"@es,
+    "pantalon capri"@fr,
+    "Capribroek"@nl,
+    "Capribroeken"@nl,
+    "七分褲"@zh-hant,
+    "卡布利褲"@zh-hant,
+    "卡布里褲"@zh-hant,
+    "kǎ bù lì kù"@zh-latn-pinyin-x-hanyu,
+    "ka  bu li ku"@zh-latn-pinyin-x-notone,
+    "k'a  pu li k'u"@zh-latn-wadegile;
   skos:definition
     "Women's casual trousers with a tapered leg that ends above the ankle which often have a vertical slit at the outside bottom edge."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6816,6 +8468,11 @@ coco:CC00423 a skos:Concept;
 
 coco:CC00424 a skos:Concept;
   dcterms:modified "2026-12-21T00:15:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "drop front pants"@en,
+    "drop-front pants"@en,
+    "klepbroek"@nl,
+    "klepbroeken"@nl;
   skos:definition
     "Originally a pair of pants for men, made in different lengths throughout history, which closed in the front with a flap the wearer can button to the waistband. Developed from the braguette, or codpiece, around 1600. Common garment for men around 1800."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6834,6 +8491,16 @@ coco:CC00424 a skos:Concept;
 
 coco:CC00425 a skos:Concept;
   dcterms:modified "2026-12-21T00:16:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Hüfthose"@de,
+    "Hüfthosen"@de,
+    "hip huggers (trousers)"@en,
+    "hip-huggers (trousers)"@en,
+    "hiphuggers (trousers)"@en,
+    "pantalón de tiro corto"@es,
+    "pantalon serré aux hanches"@fr,
+    "heupbroek"@nl,
+    "heupbroeken"@nl;
   skos:definition
     "Low slung, usually close-fitting trousers that rest on the hips."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6852,6 +8519,35 @@ coco:CC00425 a skos:Concept;
 
 coco:CC00426 a skos:Concept;
   dcterms:modified "2026-12-21T00:16:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Bluejeans"@de,
+    "Jeans"@de,
+    "παντελόνι τζην"@el,
+    "παντελόνια τζην"@el,
+    "blue jeans"@en,
+    "jeans"@en,
+    "jeans, blue"@en,
+    "jeans"@es,
+    "pantalón tejano"@es,
+    "pantalón vaquero"@es,
+    "jean"@fr,
+    "jeans"@fr,
+    "ג'ינס"@he,
+    "ג'ינסים"@he,
+    "jeans"@it,
+    "jeans"@nl,
+    "jeansbroek"@nl,
+    "jeansbroeken"@nl,
+    "spijkerbroek"@nl,
+    "spijkerbroeken"@nl,
+    "džins"@sr,
+    "斜紋布工作褲"@zh-hant,
+    "牛仔褲"@zh-hant,
+    "粗斜紋棉布褲"@zh-hant,
+    "粗斜紋藍布褲"@zh-hant,
+    "niú zǎi kù"@zh-latn-pinyin-x-hanyu,
+    "niu zai ku"@zh-latn-pinyin-x-notone,
+    "niu tsai k'u"@zh-latn-wadegile;
   skos:definition
     "Trousers of heavy, twilled fabric, especially cotton denim."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6870,6 +8566,25 @@ coco:CC00426 a skos:Concept;
 
 coco:CC00427 a skos:Concept;
   dcterms:modified "2026-12-21T00:16:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Jodhpurhose"@de,
+    "Jodhpurhosen"@de,
+    "breeches, jodhpur"@en,
+    "jodhpur (trousers)"@en,
+    "jodhpur breeches"@en,
+    "jodhpurs (trousers)"@en,
+    "jodphurs (trousers)"@en,
+    "jodhpur"@es,
+    "pantalón bombacho"@es,
+    "jodhpurs"@fr,
+    "jodhpur (broek)"@nl,
+    "jodhpurs (broeken)"@nl,
+    "傑得普騎馬褲"@zh-hant,
+    "馬褲 (褲子)"@zh-hant,
+    "騎馬褲"@zh-hant,
+    "ma kù"@zh-latn-pinyin-x-hanyu,
+    "ma ku"@zh-latn-pinyin-x-notone,
+    "ma k'u"@zh-latn-wadegile;
   skos:definition
     "Trousers cut full over the hips and thighs and tapering at the knee to become tightfitting from knee to ankle, especially those worn with boots for horseback riding or hiking. For trousers cut wide around the thighs and extending to the calf, use \"riding breeches.\""@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6888,6 +8603,14 @@ coco:CC00427 a skos:Concept;
 
 coco:CC00428 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Überhose"@de,
+    "Überhosen"@de,
+    "overalls (trousers)"@en,
+    "overhauls"@en,
+    "pantalón con peto"@es,
+    "cavaleristenbroek"@nl,
+    "cavaleristenbroeken"@nl;
   skos:definition
     "Close-fitting trousers that fit over footwear and strap under the sole, worn especially as part of a military uniform or for horseback riding. Use also for loose-fitting trousers worn over breeches or other bifurcated garments as protective wear by military personnel and others, especially during the 18th and 19th centuries."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6906,6 +8629,11 @@ coco:CC00428 a skos:Concept;
 
 coco:CC00429 a skos:Concept;
   dcterms:modified "2026-12-21T00:17:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "overtrouser"@en,
+    "overtrousers"@en,
+    "buitenbroek"@nl,
+    "buitenbroeken"@nl;
   skos:definition
     "Trousers worn as an extra layer of clothing made of waterproof or other protective material."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6924,16 +8652,44 @@ coco:CC00429 a skos:Concept;
 
 coco:CC00430 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Pantalon"@de,
+    "Pantalons"@de,
+    "pantaloons"@en,
+    "pantalón tubo"@es,
+    "pantalon  ample"@fr,
+    "pantalon à sous-pieds"@nl,
+    "pantalons à sous-pieds"@nl,
+    "slobbroek"@nl,
+    "slobbroeken"@nl,
+    "souspied"@nl,
+    "souspieds"@nl;
   skos:prefLabel "pantaloons"@en;
   skos:related <http://vocab.getty.edu/aat/300046184>.
 
 coco:CC00431 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "pedal pushers"@en,
+    "pushers, pedal"@en,
+    "pantalón de ciclista"@es,
+    "pantalon corsaire"@fr,
+    "kuitbroek"@nl,
+    "kuitbroeken"@nl,
+    "女性單車褲"@zh-hant,
+    "自行車褲"@zh-hant,
+    "nǚ xìng dān chē kù"@zh-latn-pinyin-x-hanyu,
+    "nü xing dan che ku"@zh-latn-pinyin-x-notone,
+    "nü hsing tan ch'e k'u"@zh-latn-wadegile;
   skos:prefLabel "pedal pushers"@en;
   skos:related <http://vocab.getty.edu/aat/300209926>.
 
 coco:CC00432 a skos:Concept;
   dcterms:modified "2026-12-21T00:17:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "puffed pants"@en,
+    "pofbroek"@nl,
+    "pofbroeken"@nl;
   skos:definition
     "Pants that puff at the ankles, due to the fabric gathered in banded cuffs or at the seam."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6950,6 +8706,17 @@ coco:CC00432 a skos:Concept;
 
 coco:CC00433 a skos:Concept;
   dcterms:modified "2026-12-21T00:18:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Reithose"@de,
+    "Reithosen"@de,
+    "breeches, riding"@en,
+    "riding breeches"@en,
+    "pantalón de montar"@es,
+    "culotte d'équitation"@fr,
+    "ballonbroek"@nl,
+    "ballonbroeken"@nl,
+    "rijbroek"@nl,
+    "rijbroeken"@nl;
   skos:definition
     "Trousers cut wide around the thighs and then tightly fitted from just above the knees to the calves; worn by men and women for horseback riding. For trousers cut full over hips and thighs and extending to the ankles, use \"jodhpurs.\""@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6969,6 +8736,27 @@ coco:CC00433 a skos:Concept;
 
 coco:CC00434 a skos:Concept;
   dcterms:modified "2026-12-21T00:18:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "balloon pants"@en,
+    "chalwar"@en,
+    "harem pants"@en,
+    "salvar"@en,
+    "salwar"@en,
+    "shalvar"@en,
+    "shalwar"@en,
+    "shulwar"@en,
+    "shulwaur"@en,
+    "turkish trousers"@en,
+    "pantalón harén"@es,
+    "pantalón turco"@es,
+    "shalwar"@fr,
+    "shalwar"@nl,
+    "沙瓦褲"@zh-hant,
+    "莎爾瓦"@zh-hant,
+    "莎瓦"@zh-hant,
+    "shā ěr wǎ"@zh-latn-pinyin-x-hanyu,
+    "sha er wa"@zh-latn-pinyin-x-notone,
+    "sha erh wa"@zh-latn-wadegile;
   skos:definition
     "Loose, ankle-length trousers that are gathered or otherwise relatively tight around the ankles. They are worn by both men and women in India and Southeast Asia; often worn with a tunic-like over-garment."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -6988,6 +8776,19 @@ coco:CC00434 a skos:Concept;
 
 coco:CC00435 a skos:Concept;
   dcterms:modified "2026-12-21T00:18:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "slacks"@en,
+    "pantalón informal"@es,
+    "pantalon tout aller"@fr,
+    "slack"@nl,
+    "slacks"@nl,
+    "便褲"@zh-hant,
+    "家居便褲"@zh-hant,
+    "家常褲"@zh-hant,
+    "寬鬆長褲"@zh-hant,
+    "biàn  kù"@zh-latn-pinyin-x-hanyu,
+    "bian  ku"@zh-latn-pinyin-x-notone,
+    "pien  k'u"@zh-latn-wadegile;
   skos:definition
     "Term generally applied to trousers worn for informal wear."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7006,6 +8807,38 @@ coco:CC00435 a skos:Concept;
 
 coco:CC00436 a skos:Concept;
   dcterms:modified "2026-12-21T00:19:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "παντελόνι γυμναστικής"@el,
+    "παντελόνια γυμναστικής"@el,
+    "track trousers"@en-gb,
+    "trousers, track"@en-gb,
+    "pants, sweat"@en-us,
+    "sweat pants"@en-us,
+    "sweatpants"@en-us,
+    "sweatpants"@en,
+    "track suit trousers"@en,
+    "pantalón de entrenamiento"@es,
+    "pantalon de survêtement"@fr,
+    "pantalon en molleton"@fr,
+    "pantalons de survêtement"@fr,
+    "מכנסי אימונית"@he,
+    "מכנסי טרנינג"@he,
+    "pantalone da ginnastica"@it,
+    "pantaloni da ginnastica"@it,
+    "joggingbroek"@nl,
+    "joggingbroeken"@nl,
+    "sportbroek"@nl,
+    "trainingsbroek"@nl,
+    "trainingsbroeken"@nl,
+    "donji delovi trenerke"@sr,
+    "donji deo trenerke"@sr,
+    "棉織厚長褲"@zh-hant,
+    "運動褲"@zh-hant,
+    "運動長褲"@zh-hant,
+    "長運動褲"@zh-hant,
+    "cháng yùn dòng kù"@zh-latn-pinyin-x-hanyu,
+    "chang yun dong ku"@zh-latn-pinyin-x-notone,
+    "ch'ang yün tung k'u"@zh-latn-wadegile;
   skos:definition
     "Loose-fitting trousers of a soft, absorbent fabric such as cotton jersey, usually with a drawstring at the waist and close-fitting or elastic cuffs at the ankles; often worn with sweat shirts to form a sweat suit."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7024,21 +8857,82 @@ coco:CC00436 a skos:Concept;
 
 coco:CC00437 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "pants, toreador"@en,
+    "toreador pants"@en,
+    "pantalón de torero"@es,
+    "pantalon de style toréro"@fr,
+    "toreador broeken"@nl,
+    "緊身半長女褲"@zh-hant,
+    "鬥牛士七分褲"@zh-hant,
+    "jǐn shēn  bàn  cháng nǚ kù"@zh-latn-pinyin-x-hanyu,
+    "jin shen  ban  chang nü ku"@zh-latn-pinyin-x-notone,
+    "chin shen  pan  ch'ang nü k'u"@zh-latn-wadegile;
   skos:prefLabel "toreador pants"@en;
   skos:related <http://vocab.getty.edu/aat/300226607>.
 
 coco:CC00438 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Turnhose"@de,
+    "Turnhosen"@de,
+    "athletic shorts"@en,
+    "exercise shorts"@en,
+    "shorts, athletic"@en,
+    "shorts, exercise"@en,
+    "pantalón corto deportivo"@es,
+    "short de sport"@fr,
+    "sportbroek"@nl,
+    "sportbroeken"@nl,
+    "turnbroekje"@nl,
+    "turnbroekjes"@nl,
+    "運動短褲"@zh-hant,
+    "yùn dòng duǎn kù"@zh-latn-pinyin-x-hanyu,
+    "yun dong duan ku"@zh-latn-pinyin-x-notone,
+    "yün tung tuan k'u"@zh-latn-wadegile;
   skos:prefLabel "athletic shorts"@en;
   skos:related <http://vocab.getty.edu/aat/300257544>.
 
 coco:CC00439 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Bermuda-Shorts"@de,
+    "Bermudashorts"@de,
+    "βερμούδα"@el,
+    "βερμούδες"@el,
+    "bermuda"@en,
+    "bermuda shorts"@en,
+    "Bermuda shorts"@en,
+    "shorts, Bermuda"@en,
+    "bermudas"@es,
+    "pantalón bermudas"@es,
+    "bermuda"@fr,
+    "bermudas"@fr,
+    "מכנסי ברמודה"@he,
+    "pantalone bermuda"@it,
+    "pantaloni bermuda"@it,
+    "bermuda"@nl,
+    "bermuda's"@nl,
+    "bermudashort"@nl,
+    "bermudashorts"@nl,
+    "bermude"@sr;
   skos:prefLabel "Bermuda shorts"@en;
   skos:related <http://vocab.getty.edu/aat/300221453>.
 
 coco:CC00440 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "short shorts"@en,
+    "shorts, short"@en,
+    "minishort"@es,
+    "short court"@fr,
+    "short short"@nl,
+    "short shorts"@nl,
+    "超短褲"@zh-hant,
+    "迷你短褲"@zh-hant,
+    "chāo duǎn kù"@zh-latn-pinyin-x-hanyu,
+    "chao duan ku"@zh-latn-pinyin-x-notone,
+    "ch'ao tuan k'u"@zh-latn-wadegile;
   skos:prefLabel "short shorts"@en;
   skos:related <http://vocab.getty.edu/aat/300221447>.
 
@@ -7084,6 +8978,17 @@ coco:CC00443 a skos:Concept;
 
 coco:CC00444 a skos:Concept;
   dcterms:modified "2026-11-23T22:17:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Soutane"@de,
+    "Soutanen"@de,
+    "cassock (liturgical costume)"@en,
+    "cassocks (liturgical costume)"@en,
+    "balandrán"@es,
+    "sotana"@es,
+    "sotanas"@es,
+    "soutane"@fr,
+    "soutane"@nl,
+    "soutanes"@nl;
   skos:definition
     "Ankle-length garments of various types, but usually having long, narrow sleeves; worn especially members of the clergy and others participating in church services."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7102,6 +9007,16 @@ coco:CC00444 a skos:Concept;
 
 coco:CC00445 a skos:Concept;
   dcterms:modified "2026-11-23T22:17:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "chasuble (liturgical vestment)"@en,
+    "chasubles (liturgical vestments)"@en,
+    "planeta"@en,
+    "casulla"@es,
+    "guitarra (vestidura sacerdotal)"@es,
+    "chasuble"@fr,
+    "chasubles"@fr,
+    "kazuifel"@nl,
+    "kazuifels"@nl;
   skos:definition
     "Sleeveless outer vestments in the form of a wide cloak or mantle that slips over the wearer's head and remains open at the sides. Chasubles are worn over the alb and stole by the celebrant at Mass."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7156,6 +9071,20 @@ coco:CC00447 a skos:Concept;
 
 coco:CC00448 a skos:Concept;
   dcterms:modified "2026-11-23T22:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "cope"@en,
+    "copes"@en,
+    "capa consistorial"@es,
+    "capa magna"@es,
+    "capa pluvial"@es,
+    "chape"@fr,
+    "piviale"@it,
+    "piviali"@it,
+    "koorkap"@nl,
+    "koorkappen"@nl,
+    "koormantels"@nl,
+    "pluviale"@nl,
+    "pluviales"@nl;
   skos:definition
     "Long, semi-circular cloaklike garments fastened at the neck with a morse; worn by ecclesiastics in processions and on other ceremonial occasions. Also, similar garments worn as coronation or processional robes by laymen."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7174,6 +9103,18 @@ coco:CC00448 a skos:Concept;
 
 coco:CC00449 a skos:Concept;
   dcterms:modified "2026-11-23T22:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "alba dalmatica"@en,
+    "dalmatic"@en,
+    "dalmatica"@en,
+    "dalmaticas"@en,
+    "dalmatics"@en,
+    "dalmática"@es,
+    "dalmáticas"@es,
+    "dalmaticelle"@fr,
+    "dalmatique"@fr,
+    "dalmatiek"@nl,
+    "dalmatieken"@nl;
   skos:definition
     "Long, wide-sleeved tunics of the type worn as Christian liturgical vestments, or as secular dress in earlier periods, with or without a belt. In modern times it has been sometimes worn by kings or emperors. In the western church, the dalmatic is the outer liturgical vestment of the deacon, worn by bishops under the chasuble at solemn pontifical Masses, and by priests only with permission and on certain occasions; normally priests wear chasubles and subdeacons wear tunicles."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7192,6 +9133,18 @@ coco:CC00449 a skos:Concept;
 
 coco:CC00450 a skos:Concept;
   dcterms:modified "2026-11-23T22:07:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "stole (vestment)"@en,
+    "stoles (vestments)"@en,
+    "estola (vestidura sacerdotal)"@es,
+    "estolas (vestidura sacerdotal)"@es,
+    "étole"@fr,
+    "stola"@it,
+    "stole"@it,
+    "ceremoniestola"@nl,
+    "ceremoniestola's"@nl,
+    "stola (liturgische kleding)"@nl,
+    "stolen (liturgische kleding)"@nl;
   skos:definition
     "Ecclesiastical vestments worn by bishops and priests consisting of a long narrow cloth band worn around the neck and falling from the shoulders. In the Western church, the sides of the stole are crossed over the chest."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7228,6 +9181,13 @@ coco:CC00451 a skos:Concept;
 
 coco:CC00452 a skos:Concept;
   dcterms:modified "2026-11-23T22:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "tunicle"@en,
+    "tunicles"@en,
+    "tunicela"@es,
+    "tunicelas"@es,
+    "tunica"@nl,
+    "tunica's"@nl;
   skos:definition
     "Vestments resembling dalmatics worn by subdeacons over the alb (and also by bishops between the alb and dalmatic) at celebrations of the Eucharist."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7302,6 +9262,7 @@ coco:CC00455 a skos:Concept;
 
 coco:CC00456 a skos:Concept;
   dcterms:modified "2026-12-21T02:39:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel "coquillage"@en;
   skos:definition
     "Refers to shell-like motifs, especially of the Rococo period."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7336,6 +9297,21 @@ coco:CC00457 a skos:Concept;
 
 coco:CC00458 a skos:Concept;
   dcterms:modified "2026-11-21T21:35:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Überkleid (Oberbekleidung)"@de,
+    "Überkleider (Oberbekleidungen)"@de,
+    "εξωτερικά ενδύματα"@el,
+    "εξωτερικό ένδυμα"@el,
+    "outerwear"@en,
+    "prenda exterior"@es,
+    "ropa exterior"@es,
+    "vêtements d'extérieur"@fr,
+    "vêtements de dessus"@fr,
+    "הלבשה עליונה"@he,
+    "capispalla"@it,
+    "capospalla"@it,
+    "overkleding"@nl,
+    "odeća za nošenje van kuće"@sr;
   skos:definition
     "Garments worn over other garments as the outer layer, especially those worn for protection from the natural elements. For garments worn for protection from dirt or danger, use descriptors listed under \"<protective wear>.\""@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7356,6 +9332,17 @@ coco:CC00458 a skos:Concept;
 
 coco:CC00459 a skos:Concept;
   dcterms:modified "2026-11-21T21:36:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "protective wear"@en,
+    "wear, protective"@en,
+    "ropa de protección"@es,
+    "vêtements de protection"@fr,
+    "beschermende kleding"@nl,
+    "防護性穿著"@zh-hant,
+    "防護性衣著"@zh-hant,
+    "fáng hù xìng yī zhāo"@zh-latn-pinyin-x-hanyu,
+    "fang hu xing yi zhao"@zh-latn-pinyin-x-notone,
+    "fang hu hsing i chao"@zh-latn-wadegile;
   skos:definition
     "Garments worn for protection against dirt or danger. For garments worn for protection from weather, use \"outerwear\" or its narrower terms."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7409,6 +9396,19 @@ coco:CC00462 a skos:Concept;
 
 coco:CC00463 a skos:Concept;
   dcterms:modified "2024-06-19T20:54:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "αξεσουάρ που φοριέται"@el,
+    "αξεσουάρ που φοριούνται"@el,
+    "costume accessories worn"@en,
+    "costume accessories, worn"@en,
+    "worn costume accessories"@en,
+    "worn costume accessory"@en,
+    "accesorios de vestir"@es,
+    "accessoires de vêtements portés"@fr,
+    "אביזרי תלבושת נלבשים"@he,
+    "gedragen kledingaccessoires"@nl,
+    "op het lichaam gedragen kledingaccessoires"@nl,
+    "aksesoar koji se nosi na telu"@sr;
   skos:definition
     "Items that do not form the primary articles of clothing, but are instead the smaller articles of dress, and that are worn on the body, as opposed to being carried."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7425,6 +9425,19 @@ coco:CC00463 a skos:Concept;
 
 coco:CC00464 a skos:Concept;
   dcterms:modified "2024-06-19T20:54:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "<auf dem Kopf getragene Accessoires>"@de,
+    "<αξεσουάρ για το κεφάλι>"@el,
+    "<accessories by location on the head>"@en,
+    "<accessories worn on the head>"@en,
+    "<accesorios para la cabeza>"@es,
+    "<accessoires de tête>"@fr,
+    "<אביזרים שלובשים על הראש>"@he,
+    "<accessori da indossare sulla testa>"@it,
+    "<accessoire die op het hoofd wordt gedragen>"@nl,
+    "<accessoires die op het hoofd worden gedragen>"@nl,
+    "<accessoires gedragen op het hoofd>"@nl,
+    "<aksesoar koji se nosi na glavi>"@sr;
   skos:definition
     "Costume accessories specifically worn on the head, such as hats."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7441,6 +9454,23 @@ coco:CC00464 a skos:Concept;
 
 coco:CC00465 a skos:Concept;
   dcterms:modified "2026-11-21T21:39:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Haaraccessoires"@de,
+    "αξεσουάρ μαλλιών"@el,
+    "accessories, hair"@en,
+    "hair accessories"@en,
+    "hair accessory"@en,
+    "accesorios para el cabello"@es,
+    "accessoire de cheveux"@fr,
+    "accessoires de cheveux"@fr,
+    "accessoires pour cheveux"@fr,
+    "אביזר שיער"@he,
+    "אביזרי שיער"@he,
+    "accessori per capelli"@it,
+    "haaraccessoire"@nl,
+    "haaraccessoires"@nl,
+    "ukras za kosu"@sr,
+    "ukrasi za kosu"@sr;
   skos:definition
     "Costume accessories worn in conjunction with hair on the head."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7474,6 +9504,20 @@ coco:CC00466 a skos:Concept;
 
 coco:CC00467 a skos:Concept;
   dcterms:modified "2024-06-19T20:54:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "<oberhalb der Taille getragene Accessoires>"@de,
+    "<αξεσουάρ για τα μπούστα>"@el,
+    "<αξεσουάρ για το μπούστο>"@el,
+    "<accessories by location above the waist>"@en,
+    "<accessories worn above the waist>"@en,
+    "<accesorios usados encima de la cintura>"@es,
+    "<accessoires portés au dessus de la taille>"@fr,
+    "<אביזרים שלובשים מעל המותניים>"@he,
+    "<accessori indossati sopra la vita>"@it,
+    "<accessoire die boven het middel gedragen wordt>"@nl,
+    "<accessoires die boven het middel gedragen worden>"@nl,
+    "<accessoires gedragen boven het middel>"@nl,
+    "<aksesoar koji se nosi iznad pojasa>"@sr;
   skos:definition
     "Costume accessories specifically worn above the waist, such as boutonnieres."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7490,6 +9534,19 @@ coco:CC00467 a skos:Concept;
 
 coco:CC00468 a skos:Concept;
   dcterms:modified "2024-06-19T20:54:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "<In oder unterhalb der Taille getragene Accessoires>"@de,
+    "<αξεσουάρ μέσης και κάτω>"@el,
+    "<accessories by location at the waist or below>"@en,
+    "<accessories worn at the waist or below>"@en,
+    "<accesorios usados en o debajo de la cintura>"@es,
+    "<accessoires portés à la taille et en dessous>"@fr,
+    "<אביזרים למותניים או נמוך מהם>"@he,
+    "<accessori indossati dalla vita in giù>"@it,
+    "<accessoire die om het middel of daaronder gedragen wordt>"@nl,
+    "<accessoires die om het middel of daaronder gedragen worden>"@nl,
+    "<accessoires gedragen in of onder het middel>"@nl,
+    "<aksesoar koji se nosi na struku ili ispod struka>"@sr;
   skos:definition
     "Costume accessories specifically worn at the waist or below."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7506,6 +9563,18 @@ coco:CC00468 a skos:Concept;
 
 coco:CC00469 a skos:Concept;
   dcterms:modified "2024-06-19T20:54:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "<Accessoires, an Arm oder Hand zu tragen>"@de,
+    "<αξεσουάρ άνω άκρων>"@el,
+    "<accessories by location on arms or hands>"@en,
+    "<accessories worn on arms or hands>"@en,
+    "<accesorios usados en brazos y manos>"@es,
+    "<accessoires portés sur les bras et sur les mains>"@fr,
+    "<אביזרים שלובשים על הידיים או הזרועות>"@he,
+    "<accessori indossati sulle braccia o sulle mani>"@it,
+    "<accessoires gedragen aan armen of handen>"@nl,
+    "<arm- of handaccessoires>"@nl,
+    "<aksesoar koji se nosi na rukama i šakama>"@sr;
   skos:definition
     "Costume accessories specifically worn on the arms or hands."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7522,6 +9591,19 @@ coco:CC00469 a skos:Concept;
 
 coco:CC00470 a skos:Concept;
   dcterms:modified "2024-06-19T20:54:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "<Accessoires, am Bein oder Fuß zu tragen>"@de,
+    "<am Bein oder Fuß zu tragen Accessoires>"@de,
+    "<αξεσουάρ κάτω άκρων>"@el,
+    "<accessories by location on the legs or feet>"@en,
+    "<accessories worn on the legs or feet>"@en,
+    "<accesorios usados en piernas o pies>"@es,
+    "<accessoires portés sur les jambes ou sur les pieds>"@fr,
+    "<אביזרים שלובשים על הרגליים או כפות הרגליים>"@he,
+    "<accessori indossati sulle gambe o sui piedi>"@it,
+    "<accessoires gedragen aan benen of voeten>"@nl,
+    "<been- of voetaccessoires>"@nl,
+    "<aksesoar koji se nosi na nogama i stopalima>"@sr;
   skos:definition
     "Costume accessories specifically worn on the legs, such as stockings, or the feet, such as footwear."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7538,6 +9620,20 @@ coco:CC00470 a skos:Concept;
 
 coco:CC00471 a skos:Concept;
   dcterms:modified "2024-06-19T20:54:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "αξεσουάρ χειρός"@el,
+    "carried, costume accessories"@en,
+    "costume accessories carried"@en,
+    "costume accessory carried"@en,
+    "accesorios de mano"@es,
+    "accessoires de costume portés"@fr,
+    "אביזרי תלבושות"@he,
+    "accessori non attaccati all'abito"@it,
+    "draagmiddel"@nl,
+    "draagmiddelen"@nl,
+    "meegedragen kledingaccessoire"@nl,
+    "meegedragen kledingaccessoires"@nl,
+    "aksesoar koji se nosi u ruci"@sr;
   skos:definition
     "Items that do not form the primary articles of clothing, but are instead the smaller articles of dress, and that are carried, as opposed to worn on the body."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7650,6 +9746,28 @@ coco:CC00477 a skos:Concept;
 
 coco:CC00478 a skos:Concept;
   dcterms:modified "2026-11-21T21:40:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Sportkleidung"@de,
+    "ένδυμα σπορ και αναψυχής"@el,
+    "ενδύματα σπορ και αναψυχής"@el,
+    "clothes, sports"@en,
+    "clothing, sports"@en,
+    "sport clothes"@en,
+    "sports and leisurewear"@en,
+    "sports clothes"@en,
+    "sports clothing"@en,
+    "sportswear"@en,
+    "ropa deportiva"@es,
+    "vêtements de sport et loisirs"@fr,
+    "בגדי ספורט"@he,
+    "abbiglio sportivo e per il tempo libero"@it,
+    "sport- en vrijetijdskleding"@nl,
+    "sportkleding"@nl,
+    "odeća za sport i rekreaciju"@sr,
+    "運動服"@zh-hant,
+    "yùn dòng fú"@zh-latn-pinyin-x-hanyu,
+    "yun dong fu"@zh-latn-pinyin-x-notone,
+    "yün tung fu"@zh-latn-wadegile;
   skos:definition
     "Garments and accessories designed to be worn while engaged in a specific active sport."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7668,6 +9786,11 @@ coco:CC00478 a skos:Concept;
 
 coco:CC00479 a skos:Concept;
   dcterms:modified "2024-06-19T20:54:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "boy's clothing"@en,
+    "boys' wear"@en,
+    "wear, boys'"@en,
+    "jongenskleding"@nl;
   skos:definition
     "General term for clothing designed for or worn by young males."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7684,6 +9807,11 @@ coco:CC00479 a skos:Concept;
 
 coco:CC00480 a skos:Concept;
   dcterms:modified "2024-06-19T20:54:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "girls' clothing"@en,
+    "girls' wear"@en,
+    "wear, girls'"@en,
+    "meisjeskleding"@nl;
   skos:definition
     "General term for clothing designed for or worn by young females."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7888,6 +10016,32 @@ coco:CC00492 a skos:Concept;
 
 coco:CC00493 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Bruststecker"@de,
+    "Stecker (Kleidungszubehör)"@de,
+    "Vorstecker"@de,
+    "στομαχικά"@el,
+    "στομαχικό"@el,
+    "placards (costume accessories)"@en,
+    "stomacher"@en,
+    "stomachers"@en,
+    "estomaguero"@es,
+    "pechera"@es,
+    "stomacher"@es,
+    "pièce d'estomac"@fr,
+    "pièces d'estomac"@fr,
+    "מחוך"@he,
+    "מחוכים"@he,
+    "pettorina"@it,
+    "pettorine"@it,
+    "borstlap"@nl,
+    "borstlappen"@nl,
+    "borststuk"@nl,
+    "borststukken"@nl,
+    "maagstuk"@nl,
+    "maagstukken"@nl,
+    "šteker"@sr,
+    "štekeri"@sr;
   skos:definition
     "Stiff panels, usually triangular in shape and often heavily decorated, inserted in an open bodice to cover the corset."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -7968,6 +10122,24 @@ coco:CC00497 a skos:Concept;
 
 coco:CC00498 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Dirndl"@de,
+    "Dirndlkleid"@de,
+    "Dirndln"@de,
+    "dirndl"@en,
+    "dirndls"@en,
+    "dirndl"@es,
+    "dirndls"@es,
+    "jupe paysanne"@fr,
+    "wijde rok"@nl,
+    "wijde rokken"@nl,
+    "緊腰連衣裙"@zh-hant,
+    "緊腰闊擺裙"@zh-hant,
+    "阿爾卑斯山地農家少女裝"@zh-hant,
+    "阿爾卑斯村姑裙"@zh-hant,
+    "ā ěr bēi sī cūn gū qún"@zh-latn-pinyin-x-hanyu,
+    "a er bei si cun gu qun"@zh-latn-pinyin-x-notone,
+    "a erh pei ssu ts'un ku ch'ün"@zh-latn-wadegile;
   skos:definition
     "traditional dress worn in Germany, Switzerland, Liechtenstein, Austria and South Tyrol"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -8013,6 +10185,18 @@ coco:CC00500 a skos:Concept;
 
 coco:CC00501 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Muumuu"@de,
+    "Muumuus"@de,
+    "muu-muu"@en,
+    "muu-muus"@en,
+    "muumuu"@en,
+    "muumuus"@en,
+    "muumuu"@es,
+    "muumuus"@es,
+    "muumuu"@fr,
+    "muu-muu"@nl,
+    "muu-muu's"@nl;
   skos:definition
     "loose dress, usually brightly colored or patterned, worn especially by Hawaiian women, or as a housecoat"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -8045,6 +10229,35 @@ coco:CC00502 a skos:Concept;
 
 coco:CC00503 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Redingote"@de,
+    "Redingotes"@de,
+    "ένδυμα σε στυλ ρεντινγκότας (φόρεμα)"@el,
+    "ενδύματα σε στυλ ρεντινγκότας (φορέματα)"@el,
+    "dresses, redingote"@en,
+    "redingote (dress)"@en,
+    "redingote dress"@en,
+    "redingote dresses"@en,
+    "redingotes (dresses)"@en,
+    "redingotes, robe"@en,
+    "robe redingotes"@en,
+    "redingote (vestido)"@es,
+    "redingotes (vestido)"@es,
+    "redingote"@fr,
+    "redingotes"@fr,
+    "robe redingote"@fr,
+    "שמלות רדינגוט"@he,
+    "שמלת רדינגוט"@he,
+    "finanziera da donna"@it,
+    "finanziere da donna"@it,
+    "redingote (japon)"@nl,
+    "redingote-kleden (japon)"@nl,
+    "redingote-kleed"@nl,
+    "redingotes (japonnen)"@nl,
+    "robe redingote"@nl,
+    "robes redingotes"@nl,
+    "redengot haljina"@sr,
+    "redengot haljine"@sr;
   skos:definition
     "women's dress  open in front to show an underskirt or with a front gore of contrasting material, with collar and lapels and long sleeves; or a three-quarter length or full-length fitted overcoat with flared skirts"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -8075,6 +10288,21 @@ coco:CC00504 a skos:Concept;
 
 coco:CC00505 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "afternoon costume"@en,
+    "afternoon dress"@en,
+    "costume, afternoon"@en,
+    "dress, afternoon"@en,
+    "traje de tarde"@es,
+    "middagdracht"@nl,
+    "middagdrachten"@nl,
+    "便宴服"@zh-hant,
+    "午茶裝"@zh-hant,
+    "半禮服"@zh-hant,
+    "日禮服"@zh-hant,
+    "wǔ chá zhuāng"@zh-latn-pinyin-x-hanyu,
+    "wu cha zhuang"@zh-latn-pinyin-x-notone,
+    "wu ch'a chuang"@zh-latn-wadegile;
   skos:definition
     "woman's semiformal dress for afternoon social occasions"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -8107,6 +10335,18 @@ coco:CC00506 a skos:Concept;
 
 coco:CC00507 a skos:Concept;
   dcterms:modified "2026-11-25T05:46:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "ένδυμα εγκυμοσύνης"@el,
+    "ενδύματα εγκυμοσύνης"@el,
+    "maternity clothes"@en,
+    "maternity clothing"@en,
+    "maternity wear"@en,
+    "vêtements de grossesse"@fr,
+    "בגדי הריון"@he,
+    "abbigliamento per gestanti"@it,
+    "positiekleding"@nl,
+    "zwangerschapskleding"@nl,
+    "odeća za trudnice"@sr;
   skos:definition
     "Womenswear designed to be worn during pregnancy."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -8140,6 +10380,11 @@ coco:CC00508 a skos:Concept;
 
 coco:CC00509 a skos:Concept;
   dcterms:modified "2026-11-25T05:49:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "clothes, wedding"@en,
+    "wedding clothes"@en,
+    "wedding garments"@en,
+    "trouwkleding"@nl;
   skos:definition
     "Clothing designed or worn for a wedding."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -8228,6 +10473,22 @@ coco:CC00513 a skos:Concept;
 
 coco:CC00514 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "chique-tades"@en,
+    "creves (costume components)"@en,
+    "scissoring"@en,
+    "slashes"@en,
+    "slashing"@en,
+    "slashings"@en,
+    "encolado"@es,
+    "split"@nl,
+    "splitten"@nl,
+    "切縫"@zh-hant,
+    "長嵌縫"@zh-hant,
+    "長衩"@zh-hant,
+    "zhǎng qiān fèng"@zh-latn-pinyin-x-hanyu,
+    "zhang qian feng"@zh-latn-pinyin-x-notone,
+    "chang ch'ien feng"@zh-latn-wadegile;
   skos:definition
     "decorative slit cut in any part of a garment, especially sleeves and legs, to reveal an inner garment or lining"@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -8268,6 +10529,16 @@ coco:CC00516 a skos:Concept;
 
 coco:CC00517 a skos:Concept;
   dcterms:modified "2026-11-21T21:41:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Knickerbocker"@de,
+    "Knickerbockers"@de,
+    "knickerbockers"@en,
+    "knickers (breeches)"@en,
+    "knickerbocker"@es,
+    "plus four"@es,
+    "knickerbockers"@fr,
+    "knickerbocker"@nl,
+    "knickerbockers"@nl;
   skos:definition
     "Loose-cut breeches banded at the knee."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -8302,6 +10573,11 @@ coco:CC00518 a skos:Concept;
 
 coco:CC00519 a skos:Concept;
   dcterms:modified "2026-11-25T05:51:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "nightwear"@en,
+    "lencería"@es,
+    "nacht- en ochtendkleding"@nl,
+    "nachtkleding"@nl;
   skos:definition
     "Clothing worn at night, especially garments worn to bed. For dress clothing intended to be worn to evening events, use \"evening wear.\""@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -8370,11 +10646,35 @@ coco:CC00522 a skos:Concept;
 
 coco:CC00523 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Trousses"@de,
+    "trews"@en,
+    "triubhas"@en,
+    "trooz"@en,
+    "trouse"@en,
+    "trowse"@en,
+    "trowze"@en,
+    "trues"@en,
+    "truis (trousers)"@en,
+    "pantalón escocés"@es,
+    "trew"@nl,
+    "trews"@nl;
   skos:prefLabel "trews"@en;
   skos:related <http://vocab.getty.edu/aat/300248711>.
 
 coco:CC00524 a skos:Concept;
   dcterms:modified "2026-11-23T22:06:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Bloomers"@de,
+    "Pumphose (Unterwäsche)"@de,
+    "Pumphosen (Unterwäsche)"@de,
+    "knickers (drawers)"@en-gb,
+    "bloomers"@en-us,
+    "bloomers"@en,
+    "bloomer"@es,
+    "short-culotte"@fr,
+    "directoire"@nl,
+    "directoires"@nl;
   skos:definition
     "Drawers with full, loose legs gathered above or below the knee; worn by women and children."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -8393,6 +10693,24 @@ coco:CC00524 a skos:Concept;
 
 coco:CC00525 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Shorts (Kleidung)"@de,
+    "σορτς"@el,
+    "shorts (garments)"@en,
+    "pantalón corto"@es,
+    "short"@es,
+    "short"@fr,
+    "shorts"@fr,
+    "מכנסיים קצרים, מכנסונים"@he,
+    "pantalone corto"@it,
+    "pantaloni corti"@it,
+    "korte broek"@nl,
+    "korte broeken"@nl,
+    "shorts"@nl,
+    "šorc"@sr,
+    "šorcevi"@sr,
+    "šorts"@sr,
+    "šortsevi"@sr;
   skos:definition
     "Exposed bifurcated garments extending from the waist or hip to any portion of the leg above the knee."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -9274,6 +11592,15 @@ coco:CC00579 a skos:Concept;
 
 coco:CC00580 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "gusset (costume component)"@en,
+    "gussets (costume components)"@en,
+    "escudete (componente de vestuario)"@es,
+    "escudetes (componentes de vestuario)"@es,
+    "nesga"@es,
+    "figuurnaden"@nl,
+    "spie"@nl,
+    "spieën"@nl;
   skos:definition
     "Variously shaped inserts, as of cloth or leather, placed in a seam, as in a sleeve or glove, to strenghten or enlarge some part; also, pieces of chain mail or plate at the openings of the joints in a suit of armor."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -9658,6 +11985,29 @@ coco:CC00601 a skos:Concept;
 
 coco:CC00602 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Cape"@de,
+    "Capes"@de,
+    "κάπα"@el,
+    "κάπες"@el,
+    "μπέρτα"@el,
+    "μπέρτες"@el,
+    "cape (outerwear)"@en,
+    "capes (outerwear)"@en,
+    "capa corta (prenda exterior)"@es,
+    "capas cortas (prendas exterior)"@es,
+    "cape"@fr,
+    "capes"@fr,
+    "שכמיה"@he,
+    "שכמיות"@he,
+    "cappa"@it,
+    "cappe"@it,
+    "cape"@nl,
+    "capes"@nl,
+    "schoudermantel"@nl,
+    "schoudermantels"@nl,
+    "ogrtač"@sr,
+    "ogrtači"@sr;
   skos:definition
     "Sleeveless outer garments of varying lengths, fastening at the neck and falling loosely from the shoulders that function as either separate garments or attach to longer coats or cloaks."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -9676,6 +12026,19 @@ coco:CC00602 a skos:Concept;
 
 coco:CC00603 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Fußbekleidung"@de,
+    "Fußbekleidungen"@de,
+    "υπόδημα"@el,
+    "υποδήματα"@el,
+    "foot wear"@en,
+    "footwear"@en,
+    "calzado"@es,
+    "chaussures"@fr,
+    "הנעלה"@he,
+    "calzature"@it,
+    "schoeisel"@nl,
+    "obuća"@sr;
   skos:definition
     "Coverings for the feet that sometimes extend above the ankle; generally made of durable materials. Distinguished from \"hosiery,\" which is primarily leg coverings."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -9694,6 +12057,32 @@ coco:CC00603 a skos:Concept;
 
 coco:CC00604 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Gewand"@de,
+    "Gewänder"@de,
+    "Robe"@de,
+    "Roben"@de,
+    "κελεμπία"@el,
+    "κελεμπίες"@el,
+    "τήβεννοι"@el,
+    "τήβεννος"@el,
+    "robe (main garment)"@en,
+    "robes (main garments)"@en,
+    "toga (prenda principal)"@es,
+    "togas (prenda principal)"@es,
+    "robe extérieure"@fr,
+    "toge"@fr,
+    "toges"@fr,
+    "חלוק"@he,
+    "חלוקים"@he,
+    "toga"@it,
+    "toghe"@it,
+    "gewaad"@nl,
+    "gewaden"@nl,
+    "toga"@nl,
+    "toga's"@nl,
+    "odora"@sr,
+    "odore"@sr;
   skos:definition
     "Long, loose garments that tend to be of one piece and to open down the front. Examples include ordinary wear for men and women, dating from the Middle Ages forward in the West and common yet today in Asian and African countries; and similar garments often of elegant style worn for ceremonial or official occasions or as a symbol of office or profession. For women’s dresses, use \"gowns.\" For loose-fitting garments, often wraparound and worn to the bath or informally around the house use \"bathrobes.\""@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -9712,6 +12101,21 @@ coco:CC00604 a skos:Concept;
 
 coco:CC00605 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Strumpf"@de,
+    "Strümpfe"@de,
+    "Strumpfware"@de,
+    "Strumpfwaren"@de,
+    "hose (hosiery)"@en,
+    "hosiery"@en,
+    "calcetería"@es,
+    "calcetría"@es,
+    "articles chaussants"@fr,
+    "bonneterie"@fr,
+    "גרביים וגרביונים"@he,
+    "calzetteria"@it,
+    "kousen en sokken"@nl,
+    "čarape"@sr;
   skos:definition
     "Leg coverings, sometimes woven in one with panties, that extend to the ankle and usually cover the foot; generally knitted or woven, sheer or opaque, and of lightweight or heavy fabric. Distinguish from \"footwear\", which is primarily worn as coverings for the feet."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -9730,6 +12134,30 @@ coco:CC00605 a skos:Concept;
 
 coco:CC00606 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Handschuh"@de,
+    "Handschuhe"@de,
+    "γάντι"@el,
+    "γάντια"@el,
+    "glove"@en,
+    "gloves"@en,
+    "guante"@es,
+    "guantes"@es,
+    "gant"@fr,
+    "gants"@fr,
+    "כסיות"@he,
+    "כפפה"@he,
+    "כפפות"@he,
+    "guanti"@it,
+    "guanto"@it,
+    "handschoen"@nl,
+    "handschoenen"@nl,
+    "rukavica"@sr,
+    "rukavice"@sr,
+    "手套"@zh-hant,
+    "shǒu tào"@zh-latn-pinyin-x-hanyu,
+    "shou tao"@zh-latn-pinyin-x-notone,
+    "shou t'ao"@zh-latn-wadegile;
   skos:definition
     "Coverings for the hand enclosing each finger separately, sometimes extending over the wrist and arm."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -9748,6 +12176,20 @@ coco:CC00606 a skos:Concept;
 
 coco:CC00607 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "τοπ"@el,
+    "top (garment, general)"@en,
+    "tops (garments, general)"@en,
+    "haut"@fr,
+    "hauts"@fr,
+    "וסט"@he,
+    "וסטים"@he,
+    "top"@nl,
+    "topje"@nl,
+    "topjes"@nl,
+    "tops"@nl,
+    "top"@sr,
+    "topovi"@sr;
   skos:definition
     "General term for clothing worn on the upper part of the body, above the waist, excluding outerwear and underwear. Typically not used in reference to men's clothing."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -9766,6 +12208,33 @@ coco:CC00607 a skos:Concept;
 
 coco:CC00608 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Kopfbedeckung"@de,
+    "Kopfbedeckungen"@de,
+    "προστατευτικά κεφαλιού"@el,
+    "προστατευτικό κεφαλιού"@el,
+    "head-pieces (headgear)"@en,
+    "headgear"@en,
+    "headpieces (headgear)"@en,
+    "headwear"@en,
+    "accesorio para la cabeza"@es,
+    "coiffures"@fr,
+    "couvre chef"@fr,
+    "couvre-chefs"@fr,
+    "כיסוי ראש"@he,
+    "כיסויי ראש"@he,
+    "capricapi"@it,
+    "copricapo"@it,
+    "hoofdbedekking"@nl,
+    "hoofddeksel"@nl,
+    "hoofddeksels"@nl,
+    "oglavlja"@sr,
+    "帽"@zh-hant,
+    "頭上戴的東西"@zh-hant,
+    "頭飾"@zh-hant,
+    "tóu shì"@zh-latn-pinyin-x-hanyu,
+    "tou shi"@zh-latn-pinyin-x-notone,
+    "t'ou shih"@zh-latn-wadegile;
   skos:definition
     "Any covering for the head."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -9784,6 +12253,21 @@ coco:CC00608 a skos:Concept;
 
 coco:CC00609 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "βρακί"@el,
+    "βρακιά"@el,
+    "knickers (underpants)"@en-gb,
+    "panties (underwear)"@en-gb,
+    "pants (underpants)"@en-gb,
+    "underpants"@en-us,
+    "underpants"@en,
+    "calzón interior"@es,
+    "culotte"@fr,
+    "מכנסיים תחתונים"@he,
+    "תחתונים"@he,
+    "mutande"@it,
+    "onderbroek"@nl,
+    "onderbroeken"@nl;
   skos:definition
     "Garments worn next to the body and under main garments having leg openings or short or long legs."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -9801,6 +12285,32 @@ coco:CC00609 a skos:Concept;
 
 coco:CC00610 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Schmuck"@de,
+    "Schmucke"@de,
+    "κόσμημα"@el,
+    "κοσμήματα"@el,
+    "jewellery"@en-gb,
+    "jewelry"@en-us,
+    "jewelry"@en,
+    "joya"@es,
+    "bijou"@fr,
+    "bijoux"@fr,
+    "תכשיטים"@he,
+    "gioielli"@it,
+    "gioiello"@it,
+    "juweel"@nl,
+    "juwelen (sieraden)"@nl,
+    "sieraad"@nl,
+    "sieraden"@nl,
+    "jóia"@pt,
+    "jóias"@pt,
+    "nakit"@sr,
+    "珠寶"@zh-hant,
+    "首飾"@zh-hant,
+    "shǒu shì"@zh-latn-pinyin-x-hanyu,
+    "shou shi"@zh-latn-pinyin-x-notone,
+    "shou shih"@zh-latn-wadegile;
   skos:definition
     "Ornaments such as bracelets, necklaces, and rings, of precious or semiprecious materials worn or carried on the person for adornment; also includes similar articles worn or carried for devotional or mourning purposes."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;
@@ -9837,6 +12347,24 @@ coco:CC00611 a skos:Concept;
 
 coco:CC00612 a skos:Concept;
   dcterms:modified "2026-11-08T19:08:00.000Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+  skos:altLabel
+    "Tasche (Bekleidungsaccessoire)"@de,
+    "Taschen (Bekleidungsaccessoire)"@de,
+    "τσάντα"@el,
+    "τσάντες"@el,
+    "bag (costume accessory)"@en,
+    "bags (costume accessories)"@en,
+    "bolsa (accesorio)"@es,
+    "bolsas (accesorios)"@es,
+    "sacs (accessoires de costumes)"@fr,
+    "תיק"@he,
+    "תיקים"@he,
+    "borsa"@it,
+    "borse"@it,
+    "tas (kledingaccessoire)"@nl,
+    "tassen (kledingaccessoires)"@nl,
+    "tašna"@sr,
+    "tašne"@sr;
   skos:definition
     "Small, medium, or large-sized soft or rigid receptacles, intended for carrying personal articles and usually used as ladies' costume accessories. A bag is closed in on all sides except at the top, where also it generally can be closed, and usually having handles or straps for carrying on the shoulder or in the hand."@en, [ a dcmitype:Text;
       dcterms:creator [ a dcterms:Agent;

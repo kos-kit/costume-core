@@ -16,9 +16,34 @@ export function* transform({
 }): Iterable<$Object> {
   const featureConceptSchemeIdentifiers = new Map<string, NamedNode>();
 
+  const variantTermsCsvRowsByFeatureValuesId = variantTermsCsvRows.reduce(
+    (acc, variantTermsCsvRow) => {
+      let variantTermsCsvRows = acc.get(variantTermsCsvRow.feature_values_id);
+      if (!variantTermsCsvRows) {
+        variantTermsCsvRows = [];
+        acc.set(variantTermsCsvRow.feature_values_id, variantTermsCsvRows);
+      }
+      variantTermsCsvRows.push(variantTermsCsvRow);
+      return acc;
+    },
+    new Map<string, VariantTermsCsvRow[]>(),
+  );
+
   for (const termsCsvRow of termsCsvRows) {
     if (!termsCsvRow.display_name_en) {
       continue;
+    }
+
+    const altLabels: Literal[] = [];
+    for (const variantTermsCsvRow of variantTermsCsvRowsByFeatureValuesId.get(
+      termsCsvRow.id,
+    ) ?? []) {
+      altLabels.push(
+        dataFactory.literal(
+          variantTermsCsvRow.term,
+          variantTermsCsvRow["xml-lang"],
+        ),
+      );
     }
 
     const topConceptOf: NamedNode[] = [];
@@ -94,6 +119,7 @@ export function* transform({
     }
 
     yield skos.Concept(coco(termsCsvRow.id), {
+      altLabels,
       definitions,
       editorialNotes: termsCsvRow.notes,
       modified: termsCsvRow.modified_date,
