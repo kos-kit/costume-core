@@ -5,7 +5,7 @@ import { coco } from "./coco.js";
 import type { TermsCsvRow } from "./TermsCsvRow.js";
 import type { VariantTermsCsvRow } from "./VariantTermsCsvRow.js";
 
-const { skos } = builderFactory({ defaultNamespace: coco });
+const { dcmitype, dcterms, skos } = builderFactory({ defaultNamespace: coco });
 
 export function* transform({
   termsCsvRows,
@@ -41,10 +41,38 @@ export function* transform({
       topConceptOf.push(featureConceptSchemeIdentifier);
     }
 
+    const definitions: (string | ReturnType<typeof dcmitype.Text>)[] = [];
+
+    if (termsCsvRow.description_text_en) {
+      definitions.push(termsCsvRow.description_text_en);
+      definitions.push(
+        dcmitype.Text(undefined, {
+          license: termsCsvRow.description_rights_license
+            ? dcterms.LicenseDocument(
+                dataFactory.namedNode(termsCsvRow.description_rights_license),
+                {
+                  label: termsCsvRow.description_rights_license_label,
+                },
+              )
+            : [],
+          rights: termsCsvRow.description_rights_statement
+            ? dcterms.RightsStatement(
+                dataFactory.namedNode(termsCsvRow.description_rights_statement),
+                {
+                  label: termsCsvRow.description_rights_statement_label,
+                },
+              )
+            : [],
+          source: termsCsvRow.description_rights_source_url
+            ? dataFactory.namedNode(termsCsvRow.description_rights_source_url)
+            : [],
+          value: termsCsvRow.description_text_en,
+        }),
+      );
+    }
+
     yield skos.Concept(coco(termsCsvRow.id), {
-      definitions: termsCsvRow.description_text_en
-        ? [dataFactory.literal(termsCsvRow.description_text_en, "en")]
-        : [],
+      definitions,
       prefLabel: dataFactory.literal(termsCsvRow.display_name_en!, "en"),
       topConceptOf,
     });

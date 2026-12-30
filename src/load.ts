@@ -21,6 +21,10 @@ export function load(models: Iterable<$Object>): void {
       prefixes: new PrefixMap(
         [
           ["coco", coco("")],
+          ["dcmitype", namespaces.dcmitype[""]],
+          ["dcterms", namespaces.dcterms[""]],
+          ["rdf", namespaces.rdf[""]],
+          ["rdfs", namespaces.rdfs[""]],
           ["skos", namespaces.skos[""]],
         ],
         {
