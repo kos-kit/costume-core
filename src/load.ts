@@ -20,6 +20,7 @@ export function load(models: Iterable<$Object>): void {
       format: "text/turtle",
       prefixes: new PrefixMap(
         [
+          ["aat", dataFactory.namedNode("http://vocab.getty.edu/aat/")],
           ["coco", coco("")],
           ["dcmitype", namespaces.dcmitype[""]],
           ["dcterms", namespaces.dcterms[""]],
@@ -27,6 +28,8 @@ export function load(models: Iterable<$Object>): void {
           ["rdf", namespaces.rdf[""]],
           ["rdfs", namespaces.rdfs[""]],
           ["skos", namespaces.skos[""]],
+          ["xsd", namespaces.xsd[""]],
+          ["wd", dataFactory.namedNode("http://www.wikidata.org/entity/")],
         ],
         {
           factory: dataFactory,
