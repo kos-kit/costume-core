@@ -28,6 +28,7 @@ export function load(models: Iterable<$Object>): void {
           ["rdf", namespaces.rdf[""]],
           ["rdfs", namespaces.rdfs[""]],
           ["skos", namespaces.skos[""]],
+          ["skosxl", namespaces.skosxl[""]],
           ["xsd", namespaces.xsd[""]],
           ["wd", dataFactory.namedNode("http://www.wikidata.org/entity/")],
         ],

@@ -5,7 +5,9 @@ import { coco } from "./coco.js";
 import type { TermsCsvRow } from "./TermsCsvRow.js";
 import type { VariantTermsCsvRow } from "./VariantTermsCsvRow.js";
 
-const { dcmitype, dcterms, skos } = builderFactory({ defaultNamespace: coco });
+const { dcmitype, dcterms, skos, skosxl } = builderFactory({
+  defaultNamespace: coco,
+});
 
 export function* transform({
   termsCsvRows,
@@ -35,35 +37,28 @@ export function* transform({
     }
 
     const altLabels: Literal[] = [];
+    const xlAltLabels: ReturnType<typeof skosxl.Label>[] = [];
     for (const variantTermsCsvRow of variantTermsCsvRowsByFeatureValuesId.get(
       termsCsvRow.id,
     ) ?? []) {
-      altLabels.push(
-        dataFactory.literal(
-          variantTermsCsvRow.term,
-          variantTermsCsvRow["xml-lang"],
-        ),
+      const literalForm = dataFactory.literal(
+        variantTermsCsvRow.term,
+        variantTermsCsvRow["xml-lang"],
       );
-    }
-
-    const topConceptOf: NamedNode[] = [];
-
-    for (const feature of termsCsvRow.features ?? []) {
-      let featureConceptSchemeIdentifier =
-        featureConceptSchemeIdentifiers.get(feature);
-      if (!featureConceptSchemeIdentifier) {
-        featureConceptSchemeIdentifier = coco(
-          `feature/${encodeURIComponent(feature)}`,
-        );
-        yield skos.ConceptScheme(featureConceptSchemeIdentifier, {
-          prefLabel: feature,
-        });
-        featureConceptSchemeIdentifiers.set(
-          feature,
-          featureConceptSchemeIdentifier,
-        );
-      }
-      topConceptOf.push(featureConceptSchemeIdentifier);
+      altLabels.push(literalForm);
+      xlAltLabels.push(
+        skosxl.Label(undefined, {
+          bibliographicCitation: variantTermsCsvRow.references,
+          created: variantTermsCsvRow.record_created_on,
+          literalForm,
+          modified: variantTermsCsvRow.record_modified_on,
+          source: variantTermsCsvRow.AATID
+            ? dataFactory.namedNode(
+                `http://vocab.getty.edu/aat/${variantTermsCsvRow.AATID}`,
+              )
+            : undefined,
+        }),
+      );
     }
 
     const definitions: (Literal | ReturnType<typeof dcmitype.Text>)[] = [];
@@ -104,30 +99,52 @@ export function* transform({
       );
     }
 
-    const related: NamedNode[] = [];
+    const closeMatch: NamedNode[] = [];
+    const exactMatch: NamedNode[] = [];
     if (termsCsvRow.AATID) {
-      related.push(
+      exactMatch.push(
         dataFactory.namedNode(
           `http://vocab.getty.edu/aat/${termsCsvRow.AATID}`,
         ),
       );
     }
     if (termsCsvRow.WikidataID) {
-      related.push(
+      closeMatch.push(
         dataFactory.namedNode(`http://www.wikidata.org/entity/Q1335051`),
       );
     }
 
+    const topConceptOf: NamedNode[] = [];
+    for (const feature of termsCsvRow.features ?? []) {
+      let featureConceptSchemeIdentifier =
+        featureConceptSchemeIdentifiers.get(feature);
+      if (!featureConceptSchemeIdentifier) {
+        featureConceptSchemeIdentifier = coco(
+          `feature/${encodeURIComponent(feature)}`,
+        );
+        yield skos.ConceptScheme(featureConceptSchemeIdentifier, {
+          prefLabel: feature,
+        });
+        featureConceptSchemeIdentifiers.set(
+          feature,
+          featureConceptSchemeIdentifier,
+        );
+      }
+      topConceptOf.push(featureConceptSchemeIdentifier);
+    }
+
     yield skos.Concept(coco(termsCsvRow.id), {
       altLabels,
+      closeMatch,
       definitions,
       editorialNotes: termsCsvRow.notes,
+      exactMatch,
       modified: termsCsvRow.modified_date,
       prefLabel: termsCsvRow.display_name_en
         ? dataFactory.literal(termsCsvRow.display_name_en, "en")
         : undefined,
-      related,
       topConceptOf,
+      xlAltLabels,
     });
   }
 }
