@@ -135,6 +135,7 @@ export function* transform({
 
     yield skos.Concept(coco(termsCsvRow.id), {
       altLabels,
+      bibliographicCitation: termsCsvRow.references,
       closeMatch,
       definitions,
       editorialNotes: termsCsvRow.notes,

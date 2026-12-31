@@ -5327,6 +5327,9 @@ coco:CC00135 a skos:Concept;
   skos:topConceptOf coco:feature/sleeveType.
 
 coco:CC00136 a skos:Concept;
+  dcterms:bibliographicCitation
+    "(Calasibetta, 1988, p. 524)",
+    "(Koester et al., 1991, p. 15)";
   dcterms:modified "2026-11-24T20:45:00.000Z"^^xsd:dateTime;
   skos:closeMatch wd:Q1335051;
   skos:definition
@@ -5376,6 +5379,9 @@ coco:CC00138 a skos:Concept;
   skos:topConceptOf coco:feature/sleeveType.
 
 coco:CC00139 a skos:Concept;
+  dcterms:bibliographicCitation
+    "(Calasibetta, 1988, p. 523-524)",
+    "(Koester et al., 1991, p. 14)";
   dcterms:modified "2026-11-24T21:00:00.000Z"^^xsd:dateTime;
   skos:closeMatch wd:Q1335051;
   skos:definition
@@ -5397,6 +5403,9 @@ coco:CC00140 a skos:Concept;
   skos:prefLabel "sleeve panes"@en.
 
 coco:CC00141 a skos:Concept;
+  dcterms:bibliographicCitation
+    "(Calderin, 2013, p. 132)",
+    "(Rosen, 2004, p. 46)";
   dcterms:modified "2026-12-21T06:22:00.000Z"^^xsd:dateTime;
   skos:closeMatch wd:Q1335051;
   skos:definition
@@ -5486,6 +5495,9 @@ coco:CC00143 a skos:Concept;
     ].
 
 coco:CC00144 a skos:Concept;
+  dcterms:bibliographicCitation
+    "(Calasibetta, 1988, p. 521)",
+    "(Koester et al., 1991, p. 13)";
   dcterms:modified "2026-11-25T06:31:00.000Z"^^xsd:dateTime;
   skos:closeMatch wd:Q1335051;
   skos:definition
@@ -5566,6 +5578,7 @@ coco:CC00148 a skos:Concept;
   skos:topConceptOf coco:feature/sleeveLength.
 
 coco:CC00149 a skos:Concept;
+  dcterms:bibliographicCitation "(Koester et al., 1991, p. 13)";
   dcterms:modified "2026-11-25T06:30:00.000Z"^^xsd:dateTime;
   skos:closeMatch wd:Q1335051;
   skos:definition
@@ -5934,6 +5947,7 @@ coco:CC00156 a skos:Concept;
   skos:topConceptOf coco:feature/waistline.
 
 coco:CC00157 a skos:Concept;
+  dcterms:bibliographicCitation "(Calasibetta, 1988, p. 603)";
   dcterms:modified "2026-12-21T01:29:00.000Z"^^xsd:dateTime;
   skos:closeMatch wd:Q1335051;
   skos:definition
@@ -6847,6 +6861,7 @@ coco:CC00185 a skos:Concept;
   skos:topConceptOf coco:feature/length.
 
 coco:CC00186 a skos:Concept;
+  dcterms:bibliographicCitation "(Calasibetta, 1988, p. 338)";
   dcterms:modified "2026-12-21T01:09:00.000Z"^^xsd:dateTime;
   skos:altLabel "maxi length"@en;
   skos:definition
@@ -6891,6 +6906,7 @@ coco:CC00187 a skos:Concept;
     ].
 
 coco:CC00188 a skos:Concept;
+  dcterms:bibliographicCitation "(Calasibetta, 1988, p. 338)";
   dcterms:modified "2026-12-21T01:16:00.000Z"^^xsd:dateTime;
   skos:definition
     "hem of an upper body garment ending at the hip level"@en, [ a dcmitype:Text;
@@ -6906,6 +6922,7 @@ coco:CC00188 a skos:Concept;
   skos:topConceptOf coco:feature/length.
 
 coco:CC00189 a skos:Concept;
+  dcterms:bibliographicCitation "(Calasibetta, 1988, p. 338)";
   dcterms:modified "2026-12-21T01:16:00.000Z"^^xsd:dateTime;
   skos:definition
     "hem ending at the knee"@en, [ a dcmitype:Text;
@@ -7058,6 +7075,7 @@ coco:CC00190 a skos:Concept;
     ].
 
 coco:CC00191 a skos:Concept;
+  dcterms:bibliographicCitation "(Calasibetta, 1988, p. 338)";
   dcterms:modified "2026-12-21T01:15:00.000Z"^^xsd:dateTime;
   skos:altLabel
     "ballerina length"@en,
@@ -7979,6 +7997,7 @@ coco:CC00227 a skos:Concept;
     coco:feature/textileMaterials.
 
 coco:CC00228 a skos:Concept;
+  dcterms:bibliographicCitation "(Calasibetta, 1988, p. 603)";
   dcterms:modified "2026-12-21T01:31:00.000Z"^^xsd:dateTime;
   skos:definition
     "waistline at the narrowest part of the torso, the natural waist"@en, [ a dcmitype:Text;
@@ -8123,6 +8142,7 @@ coco:CC00235 a skos:Concept;
     coco:feature/material.
 
 coco:CC00236 a skos:Concept;
+  dcterms:bibliographicCitation "(Calasibetta, 1988, p. 464)";
   dcterms:modified "2026-12-21T02:55:00.000Z"^^xsd:dateTime;
   skos:closeMatch wd:Q1335051;
   skos:definition
@@ -24355,6 +24375,7 @@ coco:CC00625 a skos:Concept;
   skos:topConceptOf coco:feature/rights.
 
 coco:CC00626 a skos:Concept;
+  dcterms:bibliographicCitation "(Calasibetta, 1988, p. 338)";
   dcterms:modified "2026-12-21T01:18:00.000Z"^^xsd:dateTime;
   skos:definition
     "hem of an upper body garment ending at the natural waist level"@en, [ a dcmitype:Text;
