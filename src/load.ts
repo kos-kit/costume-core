@@ -1,4 +1,4 @@
-import { type $Object, type skos, toRdfResource } from "@rdfx/builder";
+import { type $Object, toRdfResource } from "@rdfx/builder";
 import { datasetFactory } from "@rdfx/collection";
 import dataFactory from "@rdfx/data-factory";
 import { PrefixMap } from "@rdfx/iri";
